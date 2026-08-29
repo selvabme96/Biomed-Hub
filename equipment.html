@@ -1,0 +1,1920 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Medical Equipment Training | BioMed Hub
+    </title>
+
+    <meta name="description"
+          content="BioMed Hub provides practical medical equipment training for biomedical engineering students, graduates and healthcare professionals.">
+
+    <meta name="keywords"
+          content="Biomedical Engineering Training, Medical Equipment Training, Biomedical Equipment, Biomedical Engineer Training, BioMed Hub">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+          rel="stylesheet">
+
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Lato", Arial, sans-serif;
+            background: #ffffff;
+            color: #111111;
+            font-size: 18px;
+            line-height: 1.55;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+
+        /* =====================================================
+           CONTAINER
+        ===================================================== */
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: 0.3s ease;
+        }
+
+        .header.scrolled {
+            box-shadow:
+                0 2px 12px rgba(0, 0, 0, 0.10);
+        }
+
+        .header-container {
+            min-height: 105px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+
+        /* =====================================================
+           LOGO
+        ===================================================== */
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .logo-symbol {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #12a8c0;
+            color: #ffffff;
+            font-size: 42px;
+            font-weight: 900;
+            line-height: 1;
+        }
+
+        .logo-text {
+            font-size: 29px;
+            line-height: 1;
+            color: #222222;
+            font-weight: 400;
+        }
+
+        .logo-text strong {
+            font-weight: 900;
+            color: #12a8c0;
+        }
+
+        .logo-subtitle {
+            display: block;
+            margin-top: 5px;
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #777777;
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 31px;
+        }
+
+        .nav-link {
+            font-size: 17px;
+            color: #111111;
+            padding: 40px 0;
+            position: relative;
+            transition: color 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #12a8c0;
+        }
+
+        .nav-link.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 27px;
+            height: 2px;
+            background: #12a8c0;
+        }
+
+        .nav-register {
+            background: #438de3;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 3px;
+            font-size: 16px;
+            font-weight: 700;
+            transition: 0.2s ease;
+        }
+
+        .nav-register:hover {
+            background: #2675cc;
+        }
+
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: transparent;
+            font-size: 30px;
+            cursor: pointer;
+            color: #111111;
+        }
+
+
+        /* =====================================================
+           PAGE BANNER
+        ===================================================== */
+
+        .page-banner {
+            width: 100%;
+            height: 300px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(0, 35, 50, 0.72),
+                    rgba(0, 35, 50, 0.72)
+                ),
+
+                url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=80")
+                center / cover no-repeat;
+        }
+
+        .page-banner-content {
+            text-align: center;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .page-banner-content h1 {
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .page-banner-content p {
+            font-size: 20px;
+            font-weight: 400;
+        }
+
+
+        /* =====================================================
+           BREADCRUMB
+        ===================================================== */
+
+        .breadcrumb-wrapper {
+            padding-top: 24px;
+        }
+
+        .breadcrumb {
+            padding-bottom: 15px;
+            border-bottom: 1px solid #cfcfcf;
+            font-size: 18px;
+            color: #111111;
+        }
+
+        .breadcrumb a:hover {
+            color: #12a8c0;
+        }
+
+
+        /* =====================================================
+           MAIN CONTENT
+        ===================================================== */
+
+        .training-section {
+            padding: 48px 0 70px;
+        }
+
+        .training-grid {
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1.65fr)
+                minmax(390px, 1fr);
+
+            gap: 70px;
+
+            align-items: start;
+        }
+
+
+        /* =====================================================
+           LEFT CONTENT
+        ===================================================== */
+
+        .training-content h2 {
+            color: #12a6b8;
+            font-size: 34px;
+            line-height: 1.25;
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .training-content h3 {
+            color: #12a6b8;
+            font-size: 32px;
+            line-height: 1.25;
+            font-weight: 900;
+            margin-top: 27px;
+            margin-bottom: 13px;
+        }
+
+        .training-content p {
+            font-size: 18px;
+            line-height: 1.55;
+            margin-bottom: 20px;
+            color: #111111;
+        }
+
+        .training-content strong {
+            font-weight: 900;
+        }
+
+        .training-content ul {
+            margin-top: 5px;
+            margin-bottom: 22px;
+        }
+
+        .training-content li {
+            padding-left: 3px;
+            margin-bottom: 5px;
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+
+        /* =====================================================
+           COURSE LIST
+        ===================================================== */
+
+        .course-list {
+            margin-top: 8px;
+        }
+
+        .course-list li {
+            margin-bottom: 8px;
+        }
+
+        .course-title {
+            font-weight: 900;
+        }
+
+
+        /* =====================================================
+           EQUIPMENT LIST
+        ===================================================== */
+
+        .equipment-list {
+            columns: 2;
+            column-gap: 45px;
+            margin-top: 10px;
+        }
+
+        .equipment-list li {
+            break-inside: avoid;
+            margin-bottom: 8px;
+        }
+
+
+        /* =====================================================
+           ENQUIRY FORM
+        ===================================================== */
+
+        .enquiry-wrapper {
+            width: 100%;
+        }
+
+        .enquiry-wrapper h2 {
+            color: #000000;
+            font-size: 42px;
+            line-height: 1.2;
+            font-weight: 900;
+            margin-bottom: 25px;
+        }
+
+        .enquiry-form {
+            width: 100%;
+        }
+
+        .form-group {
+            margin-bottom: 13px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            border: 1px solid #a8a8a8;
+            border-radius: 28px;
+            background: #ffffff;
+            color: #333333;
+            font-family: "Lato", Arial, sans-serif;
+            font-size: 18px;
+            padding: 15px 25px;
+            outline: none;
+
+            transition:
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .form-group input,
+        .form-group select {
+            height: 56px;
+        }
+
+        .form-group textarea {
+            min-height: 135px;
+            border-radius: 25px;
+            resize: vertical;
+            line-height: 1.4;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #b5b5b5;
+            opacity: 1;
+        }
+
+        .form-group select {
+            color: #777777;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #438de3;
+
+            box-shadow:
+                0 0 0 2px
+                rgba(67, 141, 227, 0.10);
+        }
+
+
+        /* =====================================================
+           SUBMIT BUTTON
+        ===================================================== */
+
+        .submit-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 13px;
+        }
+
+        .submit-button {
+            border: none;
+            background: #438de3;
+            color: #ffffff;
+
+            min-width: 150px;
+
+            padding: 14px 30px;
+
+            border-radius: 30px;
+
+            font-family: "Lato", Arial, sans-serif;
+            font-size: 20px;
+            font-weight: 900;
+
+            cursor: pointer;
+
+            transition: 0.2s ease;
+        }
+
+        .submit-button:hover {
+            background: #2675cc;
+            transform: translateY(-1px);
+        }
+
+        .submit-button:active {
+            transform: translateY(0);
+        }
+
+
+        /* =====================================================
+           WHATSAPP
+        ===================================================== */
+
+        .whatsapp-contact {
+            margin-top: 25px;
+            padding: 18px;
+            text-align: center;
+            border-top: 1px solid #eeeeee;
+        }
+
+        .whatsapp-contact p {
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .whatsapp-link {
+            color: #159447;
+            font-size: 19px;
+            font-weight: 900;
+        }
+
+        .whatsapp-link:hover {
+            text-decoration: underline;
+        }
+
+
+        /* =====================================================
+           FORM MESSAGE
+        ===================================================== */
+
+        #formMessage {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        #formMessage.success {
+            color: #159447;
+        }
+
+        #formMessage.error {
+            color: #d22d2d;
+        }
+
+
+        /* =====================================================
+           BOTTOM CTA
+        ===================================================== */
+
+        .training-cta {
+            margin-top: 20px;
+            padding: 45px 20px;
+
+            background: #f3f8fa;
+
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+
+            text-align: center;
+        }
+
+        .training-cta h2 {
+            color: #12a6b8;
+            font-size: 34px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .training-cta p {
+            max-width: 760px;
+            margin: 0 auto 22px;
+            font-size: 18px;
+        }
+
+        .cta-button {
+            display: inline-block;
+
+            background: #438de3;
+            color: #ffffff;
+
+            padding: 13px 28px;
+
+            border-radius: 28px;
+
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        .cta-button:hover {
+            background: #2675cc;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .footer {
+            background: #ffffff;
+            border-top: 1px solid #dddddd;
+            padding-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns:
+                1.5fr
+                1fr
+                1fr
+                1fr;
+
+            gap: 40px;
+
+            padding-bottom: 35px;
+        }
+
+        .footer h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+
+            color: #12a6b8;
+
+            font-weight: 900;
+        }
+
+        .footer p {
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .footer a {
+            display: block;
+
+            font-size: 16px;
+
+            margin-bottom: 8px;
+        }
+
+        .footer a:hover {
+            color: #12a6b8;
+        }
+
+        .footer-brand p {
+            max-width: 330px;
+
+            margin-top: 15px;
+
+            color: #555555;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #eeeeee;
+
+            padding: 17px 0;
+
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+
+            font-size: 14px;
+
+            color: #666666;
+        }
+
+
+        /* =====================================================
+           BACK TO TOP
+        ===================================================== */
+
+        #backToTop {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 45px;
+            height: 45px;
+
+            border: none;
+            border-radius: 50%;
+
+            background: #438de3;
+            color: #ffffff;
+
+            font-size: 22px;
+
+            cursor: pointer;
+
+            opacity: 0;
+            visibility: hidden;
+
+            transform: translateY(10px);
+
+            transition: 0.3s ease;
+
+            z-index: 999;
+        }
+
+        #backToTop.visible {
+            opacity: 1;
+            visibility: visible;
+
+            transform: translateY(0);
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - TABLET
+        ===================================================== */
+
+        @media (max-width: 1000px) {
+
+            .header-container {
+                min-height: 85px;
+            }
+
+            .navbar {
+                gap: 18px;
+            }
+
+            .nav-link {
+                font-size: 15px;
+            }
+
+            .training-grid {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .enquiry-wrapper {
+                max-width: 650px;
+            }
+
+            .footer-grid {
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - MOBILE
+        ===================================================== */
+
+        @media (max-width: 760px) {
+
+            body {
+                font-size: 16px;
+            }
+
+            .header-container {
+                min-height: 75px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .navbar {
+                position: absolute;
+
+                top: 75px;
+                left: 0;
+                right: 0;
+
+                background: #ffffff;
+
+                border-top: 1px solid #eeeeee;
+
+                box-shadow:
+                    0 5px 15px
+                    rgba(0, 0, 0, 0.10);
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 0;
+
+                padding:
+                    10px
+                    20px
+                    20px;
+            }
+
+            .navbar.active {
+                display: flex;
+            }
+
+            .nav-link {
+                padding: 13px 0;
+
+                border-bottom: 1px solid #eeeeee;
+            }
+
+            .nav-link.active::after {
+                display: none;
+            }
+
+            .nav-register {
+                text-align: center;
+
+                margin-top: 12px;
+            }
+
+            .logo-symbol {
+                width: 43px;
+                height: 43px;
+
+                font-size: 32px;
+            }
+
+            .logo-text {
+                font-size: 23px;
+            }
+
+            .page-banner {
+                height: 230px;
+            }
+
+            .page-banner-content h1 {
+                font-size: 31px;
+            }
+
+            .page-banner-content p {
+                font-size: 16px;
+            }
+
+            .breadcrumb-wrapper {
+                padding-top: 18px;
+            }
+
+            .breadcrumb {
+                font-size: 15px;
+            }
+
+            .training-section {
+                padding: 32px 0 50px;
+            }
+
+            .training-content h2 {
+                font-size: 28px;
+            }
+
+            .training-content h3 {
+                font-size: 27px;
+            }
+
+            .training-content p,
+            .training-content li {
+                font-size: 17px;
+            }
+
+            .enquiry-wrapper h2 {
+                font-size: 34px;
+            }
+
+            .form-group input,
+            .form-group select {
+                height: 53px;
+            }
+
+            .equipment-list {
+                columns: 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+
+                gap: 25px;
+            }
+
+        }
+
+
+        /* =====================================================
+           SMALL MOBILE
+        ===================================================== */
+
+        @media (max-width: 430px) {
+
+            .container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .logo-text {
+                font-size: 20px;
+            }
+
+            .logo-symbol {
+                width: 39px;
+                height: 39px;
+
+                font-size: 29px;
+            }
+
+            .page-banner {
+                height: 200px;
+            }
+
+            .page-banner-content h1 {
+                font-size: 27px;
+            }
+
+            .training-content h2 {
+                font-size: 25px;
+            }
+
+            .training-content h3 {
+                font-size: 24px;
+            }
+
+            .enquiry-wrapper h2 {
+                font-size: 31px;
+            }
+
+            .submit-button {
+                width: 150px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header"
+        id="header">
+
+    <div class="container header-container">
+
+
+        <!-- LOGO -->
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo-symbol">
+                +
+            </span>
+
+            <span>
+
+                <span class="logo-text">
+                    BioMed <strong>Hub</strong>
+                </span>
+
+                <span class="logo-subtitle">
+                    BIOMEDICAL ENGINEERING TRAINING
+                </span>
+
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navbar"
+             id="navbar">
+
+
+            <!-- HOME -->
+
+            <a href="index.html"
+               class="nav-link">
+
+                Home
+
+            </a>
+
+
+            <!-- SERVICES -->
+
+            <a href="service.html"
+               class="nav-link">
+
+                Services
+
+            </a>
+
+
+            <!-- TRAINING -->
+
+            <a href="equipment.html"
+               class="nav-link active">
+
+                Training
+
+            </a>
+
+
+            <!-- CAREERS -->
+
+            <a href="careers.html"
+               class="nav-link">
+
+                Careers
+
+            </a>
+
+
+            <!-- ABOUT -->
+
+            <a href="index.html#about"
+               class="nav-link">
+
+                About Us
+
+            </a>
+
+
+            <!-- CONTACT -->
+
+            <a href="index.html#contact"
+               class="nav-link">
+
+                Contact Us
+
+            </a>
+
+
+            <!-- ENQUIRE -->
+
+            <a href="#enquire"
+               class="nav-register">
+
+                Enquire Now
+
+            </a>
+
+        </nav>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open Menu"
+                aria-expanded="false">
+
+            ☰
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     PAGE BANNER
+===================================================== -->
+
+<section class="page-banner">
+
+    <div class="page-banner-content">
+
+        <h1>
+            Medical Equipment Training
+        </h1>
+
+        <p>
+            Practical Skills • Technical Knowledge • Career Development
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     BREADCRUMB
+===================================================== -->
+
+<div class="container breadcrumb-wrapper">
+
+    <div class="breadcrumb">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        //
+
+        <a href="equipment.html">
+            Training
+        </a>
+
+        //
+
+        Medical Equipment Training
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     MAIN TRAINING CONTENT
+===================================================== -->
+
+<section class="training-section">
+
+    <div class="container training-grid">
+
+
+        <!-- =================================================
+             LEFT CONTENT
+        ================================================== -->
+
+        <div class="training-content">
+
+
+            <h2>
+                BioMed Hub Medical Equipment Training Services
+            </h2>
+
+
+            <p>
+
+                <strong>BioMed Hub</strong> provides practical
+                biomedical engineering training designed for
+                engineering and diploma students, biomedical
+                engineering graduates and professionals looking
+                to strengthen their technical knowledge in
+                medical devices.
+
+            </p>
+
+
+            <p>
+
+                The program focuses on
+                <strong>practical skills</strong>,
+                technical understanding and career development
+                in the medical equipment and healthcare
+                technology sector.
+
+            </p>
+
+
+            <!-- WHY CHOOSE -->
+
+            <h3>
+                Why Choose BioMed Hub?
+            </h3>
+
+
+            <ul>
+
+                <li>
+
+                    <strong>Expert Technical Training:</strong>
+                    Learn biomedical equipment concepts through
+                    structured technical sessions.
+
+                </li>
+
+
+                <li>
+
+                    <strong>Hands-On Learning:</strong>
+                    Understand medical equipment through
+                    demonstrations, practical sessions and
+                    real-world applications.
+
+                </li>
+
+
+                <li>
+
+                    <strong>Comprehensive Curriculum:</strong>
+                    Training covers commonly used medical
+                    equipment from patient monitoring and
+                    diagnostics to critical-care equipment.
+
+                </li>
+
+
+                <li>
+
+                    <strong>Career Development:</strong>
+                    Build technical confidence for opportunities
+                    in hospitals, medical-device companies,
+                    service organizations and healthcare
+                    technology.
+
+                </li>
+
+
+                <li>
+
+                    <strong>Course Certificate:</strong>
+                    Receive a course completion certificate
+                    after successful completion of the program.
+
+                </li>
+
+            </ul>
+
+
+            <!-- COURSES -->
+
+            <h3>
+                Offered Training Programs
+            </h3>
+
+
+            <ul class="course-list">
+
+                <li>
+
+                    <span class="course-title">
+                        FOUNDATION PROGRAM:
+                    </span>
+
+                    Biomedical engineering fundamentals,
+                    hospital departments, equipment identification
+                    and basic maintenance.
+
+                </li>
+
+
+                <li>
+
+                    <span class="course-title">
+                        MEDICAL EQUIPMENT PROGRAM:
+                    </span>
+
+                    Practical learning covering patient monitors,
+                    ECG, defibrillators, infusion pumps, syringe
+                    pumps, ventilators and other hospital equipment.
+
+                </li>
+
+
+                <li>
+
+                    <span class="course-title">
+                        ADVANCED TECHNICAL PROGRAM:
+                    </span>
+
+                    Equipment troubleshooting, preventive
+                    maintenance, electrical safety, fault finding,
+                    documentation and technical career preparation.
+
+                </li>
+
+            </ul>
+
+
+            <!-- EQUIPMENT -->
+
+            <h3>
+                Medical Equipment Covered
+            </h3>
+
+
+            <ul class="equipment-list">
+
+                <li>Patient Monitor</li>
+                <li>ECG Machine</li>
+                <li>Defibrillator</li>
+                <li>Syringe Pump</li>
+                <li>Infusion Pump</li>
+                <li>Ventilator</li>
+                <li>Infant Warmer</li>
+                <li>Neonatal Incubator</li>
+                <li>Fetal Monitor</li>
+                <li>Electrosurgical Unit</li>
+                <li>Biochemistry Analyzer</li>
+                <li>Autoclave</li>
+                <li>Pulse Oximeter</li>
+                <li>BP Apparatus</li>
+                <li>ECG Simulator</li>
+                <li>Electrical Safety Analyzer</li>
+
+            </ul>
+
+
+            <!-- TRAINING TOPICS -->
+
+            <h3>
+                Key Training Areas
+            </h3>
+
+
+            <ul>
+
+                <li>
+                    Equipment working principles
+                </li>
+
+                <li>
+                    Major components and functions
+                </li>
+
+                <li>
+                    Equipment operation
+                </li>
+
+                <li>
+                    Preventive maintenance
+                </li>
+
+                <li>
+                    Basic troubleshooting
+                </li>
+
+                <li>
+                    Systematic fault finding
+                </li>
+
+                <li>
+                    Medical equipment safety
+                </li>
+
+                <li>
+                    Clinical applications
+                </li>
+
+                <li>
+                    Biomedical maintenance documentation
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="training-cta">
+
+    <div class="container">
+
+        <h2>
+            Start Your Biomedical Engineering Journey
+        </h2>
+
+        <p>
+
+            Gain practical medical equipment knowledge,
+            strengthen your technical skills and prepare
+            for opportunities in the healthcare technology
+            industry.
+
+        </p>
+
+
+        <a
+            href="https://wa.me/919751813346?text=Hello%20BioMed%20Hub%2C%20I%20am%20interested%20in%20medical%20equipment%20training."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-button">
+
+            WhatsApp Us
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+            <a href="index.html"
+               class="logo">
+
+                <span class="logo-symbol">
+                    +
+                </span>
+
+                <span>
+
+                    <span class="logo-text">
+                        BioMed <strong>Hub</strong>
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <p>
+
+                Practical biomedical engineering training
+                for students, graduates and healthcare
+                technology professionals.
+
+            </p>
+
+        </div>
+
+
+        <!-- TRAINING -->
+
+        <div>
+
+            <h3>
+                Training
+            </h3>
+
+            <a href="equipment.html">
+                Medical Equipment
+            </a>
+
+            <a href="index.html#curriculum">
+                Curriculum
+            </a>
+
+            <a href="index.html#program">
+                Training Program
+            </a>
+
+        </div>
+
+
+        <!-- COMPANY -->
+
+        <div>
+
+            <h3>
+                Company
+            </h3>
+
+            <a href="index.html#about">
+                About Us
+            </a>
+
+            <!-- CAREERS → CAREERS.HTML -->
+
+            <a href="careers.html">
+                Careers
+            </a>
+
+            <a href="index.html#contact">
+                Contact Us
+            </a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div>
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                India
+            </p>
+
+            <p>
+                WhatsApp Only
+            </p>
+
+            <a
+                href="https://wa.me/919751813346"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                +91 97518 13346
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <div class="container">
+
+            <p>
+
+                © <span id="year"></span>
+                BioMed Hub.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button
+    id="backToTop"
+    type="button"
+    aria-label="Back to top">
+
+    ↑
+
+</button>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+
+        /* ================================================
+           MOBILE MENU
+        ================================================ */
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navbar =
+            document.getElementById("navbar");
+
+
+        if (menuToggle && navbar) {
+
+            menuToggle.addEventListener(
+                "click",
+                function () {
+
+                    navbar.classList.toggle(
+                        "active"
+                    );
+
+                    const open =
+                        navbar.classList.contains(
+                            "active"
+                        );
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        open
+                    );
+
+                }
+            );
+
+
+            navbar
+                .querySelectorAll("a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            navbar.classList.remove(
+                                "active"
+                            );
+
+                            menuToggle.setAttribute(
+                                "aria-expanded",
+                                "false"
+                            );
+
+                        }
+                    );
+
+                });
+
+        }
+
+
+        /* ================================================
+           HEADER SHADOW
+        ================================================ */
+
+        const header =
+            document.getElementById("header");
+
+
+        window.addEventListener(
+            "scroll",
+            function () {
+
+                if (!header) {
+                    return;
+                }
+
+                if (window.scrollY > 30) {
+
+                    header.classList.add(
+                        "scrolled"
+                    );
+
+                } else {
+
+                    header.classList.remove(
+                        "scrolled"
+                    );
+
+                }
+
+            }
+        );
+
+
+        /* ================================================
+           CURRENT YEAR
+        ================================================ */
+
+        const year =
+            document.getElementById("year");
+
+
+        if (year) {
+
+            year.textContent =
+                new Date().getFullYear();
+
+        }
+
+
+        /* ================================================
+           BACK TO TOP
+        ================================================ */
+
+        const backToTop =
+            document.getElementById(
+                "backToTop"
+            );
+
+
+        if (backToTop) {
+
+            window.addEventListener(
+                "scroll",
+                function () {
+
+                    if (window.scrollY > 400) {
+
+                        backToTop.classList.add(
+                            "visible"
+                        );
+
+                    } else {
+
+                        backToTop.classList.remove(
+                            "visible"
+                        );
+
+                    }
+
+                }
+            );
+
+
+            backToTop.addEventListener(
+                "click",
+                function () {
+
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+
+                }
+            );
+
+        }
+
+
+        /* ================================================
+           ENQUIRY FORM → WHATSAPP
+        ================================================ */
+
+        const form =
+            document.getElementById(
+                "enquiryForm"
+            );
+
+
+        const formMessage =
+            document.getElementById(
+                "formMessage"
+            );
+
+
+        if (form) {
+
+            form.addEventListener(
+                "submit",
+                function (event) {
+
+                    event.preventDefault();
+
+
+                    /* ------------------------------------
+                       GET FORM VALUES
+                    ------------------------------------ */
+
+                    const name =
+                        document
+                            .getElementById(
+                                "fullName"
+                            )
+                            .value
+                            .trim();
+
+
+                    const email =
+                        document
+                            .getElementById(
+                                "email"
+                            )
+                            .value
+                            .trim();
+
+
+                    const phone =
+                        document
+                            .getElementById(
+                                "phone"
+                            )
+                            .value
+                            .trim();
+
+
+                    const city =
+                        document
+                            .getElementById(
+                                "city"
+                            )
+                            .value
+                            .trim();
+
+
+                    const organization =
+                        document
+                            .getElementById(
+                                "organization"
+                            )
+                            .value
+                            .trim();
+
+
+                    const course =
+                        document
+                            .getElementById(
+                                "course"
+                            )
+                            .value
+                            .trim();
+
+
+                    const message =
+                        document
+                            .getElementById(
+                                "message"
+                            )
+                            .value
+                            .trim();
+
+
+                    /* ------------------------------------
+                       VALIDATION
+                    ------------------------------------ */
+
+                    if (
+                        !name ||
+                        !email ||
+                        !phone ||
+                        !city ||
+                        !course ||
+                        !message
+                    ) {
+
+                        formMessage.textContent =
+                            "Please complete all required fields.";
+
+                        formMessage.className =
+                            "error";
+
+                        return;
+
+                    }
+
+
+                    /* ------------------------------------
+                       WHATSAPP MESSAGE
+                    ------------------------------------ */
+
+                    const text =
+
+                        "Hello BioMed Hub,%0A%0A" +
+
+                        "*New Medical Equipment Training Enquiry*%0A%0A" +
+
+                        "*Full Name:* " +
+                        encodeURIComponent(name) +
+
+                        "%0A" +
+
+                        "*Email:* " +
+                        encodeURIComponent(email) +
+
+                        "%0A" +
+
+                        "*WhatsApp:* " +
+                        encodeURIComponent(phone) +
+
+                        "%0A" +
+
+                        "*City:* " +
+                        encodeURIComponent(city) +
+
+                        "%0A" +
+
+                        "*Organization / Institution:* " +
+                        encodeURIComponent(
+                            organization ||
+                            "Not provided"
+                        ) +
+
+                        "%0A" +
+
+                        "*Training Program:* " +
+                        encodeURIComponent(course) +
+
+                        "%0A" +
+
+                        "*Reason for Training:* " +
+                        encodeURIComponent(message);
+
+
+                    const whatsappURL =
+
+                        "https://wa.me/919751813346" +
+                        "?text=" +
+                        text;
+
+
+                    /* ------------------------------------
+                       SUCCESS MESSAGE
+                    ------------------------------------ */
+
+                    formMessage.textContent =
+                        "Opening WhatsApp...";
+
+                    formMessage.className =
+                        "success";
+
+
+                    /* ------------------------------------
+                       OPEN WHATSAPP
+                    ------------------------------------ */
+
+                    setTimeout(
+                        function () {
+
+                            window.open(
+                                whatsappURL,
+                                "_blank"
+                            );
+
+                        },
+                        500
+                    );
+
+                }
+            );
+
+        }
+
+    });
+
+</script>
+
+
+</body>
+
+</html>

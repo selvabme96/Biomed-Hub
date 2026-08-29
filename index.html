@@ -1,0 +1,2471 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>BioMed Hub | Biomedical Engineering Training</title>
+
+    <meta name="description"
+          content="BioMed Hub provides practical biomedical engineering training, medical equipment learning and career-focused technical education for students and graduates.">
+
+    <meta name="keywords"
+          content="Biomedical Engineering Training, Biomedical Equipment Training, Medical Equipment, Biomedical Engineer, Online Biomedical Training">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+          rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Lato",Arial,sans-serif;
+    background:#fff;
+    color:#111;
+    font-size:18px;
+    line-height:1.55;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.container{
+    width:100%;
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.header{
+    width:100%;
+    background:#fff;
+    border-bottom:1px solid #eee;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    transition:.3s ease;
+}
+
+.header.scrolled{
+    box-shadow:0 2px 12px rgba(0,0,0,.10);
+}
+
+.nav-container{
+    min-height:105px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    white-space:nowrap;
+}
+
+.logo-symbol{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#12a8c0;
+    color:#fff;
+    font-size:42px;
+    font-weight:900;
+    line-height:1;
+}
+
+.logo>span:last-child{
+    display:block;
+    font-size:29px;
+    line-height:1;
+    color:#222;
+    font-weight:400;
+}
+
+.logo>span:last-child strong{
+    font-weight:900;
+    color:#12a8c0;
+}
+
+.logo-subtitle{
+    display:block;
+    margin-top:5px;
+    font-size:10px!important;
+    letter-spacing:2px;
+    color:#777;
+    font-weight:700!important;
+}
+
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:31px;
+}
+
+.nav-link{
+    font-size:17px;
+    color:#111;
+    padding:40px 0;
+    position:relative;
+    transition:color .2s;
+    white-space:nowrap;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color:#12a8c0;
+}
+
+.nav-link.active:after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:27px;
+    height:2px;
+    background:#12a8c0;
+}
+
+.nav-register{
+    background:#438de3;
+    color:#fff;
+    padding:12px 20px;
+    border-radius:3px;
+    font-size:16px;
+    font-weight:700;
+    transition:.2s;
+}
+
+.nav-register:hover{
+    background:#2675cc;
+}
+
+.menu-toggle{
+    display:none;
+    border:0;
+    background:transparent;
+    font-size:30px;
+    cursor:pointer;
+    color:#111;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+    width:100%;
+    min-height:300px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+        rgba(0,35,50,.72),
+        rgba(0,35,50,.72)
+    ),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=80")
+    center/cover no-repeat;
+
+    color:#fff;
+}
+
+.hero-container{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:900px;
+    padding:45px 20px;
+}
+
+.hero-label{
+    display:block;
+    font-size:14px;
+    letter-spacing:2px;
+    font-weight:900;
+    margin-bottom:10px;
+    color:#fff;
+}
+
+.hero h1{
+    font-size:42px;
+    line-height:1.2;
+    font-weight:900;
+    margin-bottom:10px;
+    color:#fff;
+}
+
+.hero h1 span{
+    color:#4ed1e4;
+}
+
+.hero-content>p{
+    font-size:20px;
+    margin:0 auto 22px;
+    max-width:760px;
+    color:#fff;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:13px 25px;
+    border-radius:28px;
+    font-size:17px;
+    font-weight:900;
+    transition:.2s;
+}
+
+.btn-primary{
+    background:#438de3;
+    color:#fff;
+    border:0;
+}
+
+.btn-primary:hover{
+    background:#2675cc;
+}
+
+.btn-outline{
+    border:1px solid #fff;
+    color:#fff;
+    background:transparent;
+}
+
+.btn-outline:hover{
+    background:#fff;
+    color:#111;
+}
+
+.hero-highlights{
+    display:flex;
+    justify-content:center;
+    gap:0;
+    margin-top:18px;
+}
+
+.hero-highlights>div{
+    min-width:155px;
+    padding:8px 20px;
+    border-right:1px solid rgba(255,255,255,.35);
+}
+
+.hero-highlights>div:last-child{
+    border-right:0;
+}
+
+.hero-highlights strong{
+    display:block;
+    font-size:27px;
+    font-weight:900;
+    color:#4ed1e4;
+}
+
+.hero-highlights span{
+    display:block;
+    font-size:14px;
+    color:#fff;
+}
+
+.hero-visual{
+    display:none;
+}
+
+
+/* =====================================================
+   BREADCRUMB
+===================================================== */
+
+.breadcrumb-wrapper{
+    padding-top:24px;
+}
+
+.breadcrumb{
+    padding-bottom:15px;
+    border-bottom:1px solid #cfcfcf;
+    font-size:18px;
+    color:#111;
+}
+
+.breadcrumb a:hover{
+    color:#12a8c0;
+}
+
+
+/* =====================================================
+   COMMON SECTIONS
+===================================================== */
+
+.section{
+    padding:55px 0;
+}
+
+.section:nth-of-type(even){
+    background:#fff;
+}
+
+.program-intro{
+    padding:35px 0;
+    border-bottom:1px solid #ddd;
+    background:#fff;
+    text-align:center;
+}
+
+.program-intro p{
+    color:#12a8c0;
+    font-size:14px;
+    font-weight:900;
+    letter-spacing:2px;
+    margin-bottom:7px;
+}
+
+.program-intro h2{
+    font-size:32px;
+    color:#111;
+    font-weight:900;
+    line-height:1.25;
+}
+
+.program-intro h2 span,
+.section-heading h2 span{
+    color:#12a8c0;
+}
+
+.section-heading{
+    margin-bottom:32px;
+}
+
+.section-tag{
+    display:block;
+    color:#12a8c0;
+    font-size:14px;
+    font-weight:900;
+    letter-spacing:2px;
+    margin-bottom:8px;
+}
+
+.section-heading h2{
+    font-size:34px;
+    line-height:1.25;
+    color:#111;
+    font-weight:900;
+    margin-bottom:12px;
+}
+
+.section-heading p{
+    font-size:18px;
+    color:#111;
+    max-width:800px;
+}
+
+
+/* =====================================================
+   PROGRAM
+===================================================== */
+
+.program-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:0 55px;
+}
+
+.program-card{
+    padding:22px 0;
+    border-bottom:1px solid #ddd;
+    background:#fff;
+}
+
+.program-icon{
+    display:none;
+}
+
+.program-card h3{
+    color:#12a6b8;
+    font-size:27px;
+    line-height:1.25;
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+.program-card p{
+    font-size:18px;
+    color:#111;
+    margin-bottom:8px;
+}
+
+.card-link{
+    color:#438de3;
+    font-size:17px;
+    font-weight:900;
+}
+
+.card-link:hover{
+    text-decoration:underline;
+}
+
+.program-info{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    border-top:1px solid #ddd;
+    border-bottom:1px solid #ddd;
+    margin-top:25px;
+}
+
+.program-info>div{
+    text-align:center;
+    padding:18px;
+    border-right:1px solid #ddd;
+}
+
+.program-info>div:last-child{
+    border-right:0;
+}
+
+.program-info span{
+    display:block;
+    color:#777;
+    font-size:12px;
+    letter-spacing:1.5px;
+    font-weight:700;
+}
+
+.program-info strong{
+    font-size:18px;
+    font-weight:900;
+}
+
+
+/* =====================================================
+   EQUIPMENT
+===================================================== */
+
+.equipment-preview{
+    background:#f7fafb;
+    border-top:1px solid #eee;
+    border-bottom:1px solid #eee;
+}
+
+.equipment-preview .section-heading{
+    margin-bottom:0;
+}
+
+
+/* =====================================================
+   CURRICULUM
+===================================================== */
+
+.curriculum{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0 55px;
+}
+
+.curriculum-item{
+    display:grid;
+    grid-template-columns:55px 1fr;
+    gap:15px;
+    padding:22px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.module-number{
+    width:45px;
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#12a8c0;
+    color:#fff;
+    font-weight:900;
+    font-size:15px;
+}
+
+.curriculum-item h3{
+    color:#12a6b8;
+    font-size:23px;
+    line-height:1.3;
+    font-weight:900;
+    margin-bottom:5px;
+}
+
+.curriculum-item p{
+    font-size:17px;
+    color:#111;
+}
+
+
+/* =====================================================
+   METHODOLOGY
+===================================================== */
+
+.methodology{
+    background:#fff;
+}
+
+.method-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.method-card{
+    padding:24px 0;
+    border-top:3px solid #12a8c0;
+}
+
+.method-card>span{
+    color:#438de3;
+    font-weight:900;
+}
+
+.method-card h3{
+    font-size:22px;
+    color:#111;
+    font-weight:900;
+    margin:6px 0;
+}
+
+.method-card p{
+    font-size:17px;
+}
+
+
+/* =====================================================
+   ABOUT
+===================================================== */
+
+.about-section{
+    background:#f7fafb;
+    border-top:1px solid #eee;
+    border-bottom:1px solid #eee;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:260px 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-logo{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    background:#12a8c0;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+}
+
+.about-logo span{
+    font-size:60px;
+    font-weight:900;
+    line-height:1;
+}
+
+.about-logo strong{
+    font-size:30px;
+    line-height:1;
+}
+
+.about-logo small{
+    margin-top:7px;
+    font-size:11px;
+    letter-spacing:3px;
+}
+
+.about-content h2{
+    font-size:34px;
+    line-height:1.25;
+    font-weight:900;
+    margin-bottom:15px;
+}
+
+.about-content h2 span{
+    color:#12a8c0;
+}
+
+.about-content p{
+    font-size:18px;
+    margin-bottom:18px;
+}
+
+
+/* =====================================================
+   REGISTRATION
+===================================================== */
+
+.registration-section{
+    padding:55px 0 70px;
+}
+
+.registration-container{
+    display:grid;
+    grid-template-columns:minmax(0,1.65fr) minmax(390px,1fr);
+    gap:70px;
+    align-items:start;
+}
+
+.registration-content h2{
+    color:#12a6b8;
+    font-size:34px;
+    line-height:1.25;
+    font-weight:900;
+    margin-bottom:18px;
+}
+
+.registration-content h2 span{
+    color:#12a6b8;
+}
+
+.registration-content>p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.registration-points{
+    margin-top:10px;
+}
+
+.registration-points span{
+    display:block;
+    font-size:18px;
+    margin-bottom:9px;
+}
+
+.registration-form{
+    width:100%;
+}
+
+.registration-form h3{
+    color:#000;
+    font-size:42px;
+    line-height:1.2;
+    font-weight:900;
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:13px;
+}
+
+.form-group label{
+    display:none;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    border:1px solid #a8a8a8;
+    border-radius:28px;
+    background:#fff;
+    color:#333;
+    font-family:"Lato",Arial,sans-serif;
+    font-size:18px;
+    padding:15px 25px;
+    outline:none;
+    transition:.2s;
+}
+
+.form-group input,
+.form-group select{
+    height:56px;
+}
+
+.form-group textarea{
+    min-height:135px;
+    border-radius:25px;
+    resize:vertical;
+    line-height:1.4;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+    color:#b5b5b5;
+    opacity:1;
+}
+
+.form-group select{
+    color:#b5b5b5;
+    appearance:none;
+
+    background-image:
+    linear-gradient(45deg,transparent 50%,#888 50%),
+    linear-gradient(135deg,#888 50%,transparent 50%);
+
+    background-position:
+    calc(100% - 22px) 24px,
+    calc(100% - 16px) 24px;
+
+    background-size:6px 6px,6px 6px;
+    background-repeat:no-repeat;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#438de3;
+    box-shadow:0 0 0 2px rgba(67,141,227,.1);
+}
+
+.registration-form>.btn{
+    display:block;
+    margin:15px auto 0;
+    min-width:150px;
+    text-align:center;
+    border:0;
+    cursor:pointer;
+}
+
+#registrationMessage{
+    text-align:center;
+    margin-top:15px;
+    font-size:16px;
+    font-weight:700;
+}
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.contact-section{
+    background:#fff;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.contact-card{
+    border:1px solid #ddd;
+    padding:28px 22px;
+    text-align:center;
+    background:#fff;
+}
+
+.contact-icon{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.contact-card h3{
+    color:#12a6b8;
+    font-size:25px;
+    font-weight:900;
+    margin-bottom:7px;
+}
+
+.contact-card p{
+    font-size:17px;
+    margin-bottom:15px;
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.cta{
+    padding:45px 0;
+    background:#12a8c0;
+    color:#fff;
+}
+
+.cta-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.cta-container>div>span{
+    font-size:13px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.cta h2{
+    font-size:34px;
+    line-height:1.2;
+    font-weight:900;
+    margin-top:5px;
+}
+
+.cta h2 strong{
+    color:#fff;
+}
+
+.btn-white{
+    background:#fff;
+    color:#438de3;
+    padding:13px 28px;
+    border-radius:28px;
+    font-weight:900;
+    white-space:nowrap;
+}
+
+.btn-white:hover{
+    background:#f0f0f0;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+    background:#fff;
+    border-top:1px solid #ddd;
+    padding-top:40px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:35px;
+}
+
+.footer .logo>span:last-child{
+    font-size:24px;
+}
+
+.footer-brand p{
+    font-size:16px;
+    color:#555;
+    margin-top:15px;
+    max-width:320px;
+}
+
+.footer h3{
+    font-size:20px;
+    margin-bottom:15px;
+    color:#12a6b8;
+    font-weight:900;
+}
+
+.footer-column a,
+.footer-column p{
+    display:block;
+    font-size:16px;
+    color:#333;
+    margin-bottom:8px;
+}
+
+.footer-column a:hover{
+    color:#12a8c0;
+}
+
+.footer-bottom{
+    border-top:1px solid #ddd;
+    padding:15px 0;
+}
+
+.footer-bottom p{
+    text-align:center;
+    font-size:14px;
+    color:#777;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:1000px){
+
+    .navbar{
+        gap:18px;
+    }
+
+    .nav-link{
+        font-size:15px;
+    }
+
+    .program-grid,
+    .curriculum{
+        grid-template-columns:1fr;
+    }
+
+    .method-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .registration-container{
+        grid-template-columns:1fr;
+        gap:45px;
+    }
+
+    .about-container{
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .contact-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+
+@media(max-width:760px){
+
+    .nav-container{
+        min-height:75px;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .navbar{
+        position:absolute;
+        top:75px;
+        left:0;
+        right:0;
+        background:#fff;
+        border-top:1px solid #eee;
+        box-shadow:0 5px 15px rgba(0,0,0,.1);
+        display:none;
+        flex-direction:column;
+        align-items:stretch;
+        gap:0;
+        padding:10px 20px 20px;
+    }
+
+    .navbar.active{
+        display:flex;
+    }
+
+    .nav-link{
+        padding:13px 0;
+        border-bottom:1px solid #eee;
+    }
+
+    .nav-link.active:after{
+        display:none;
+    }
+
+    .nav-register{
+        text-align:center;
+        margin-top:12px;
+    }
+
+    .logo-symbol{
+        width:43px;
+        height:43px;
+        font-size:32px;
+    }
+
+    .logo>span:last-child{
+        font-size:23px;
+    }
+
+    .logo-subtitle{
+        font-size:8px!important;
+        letter-spacing:1.2px;
+    }
+
+    .hero{
+        min-height:300px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero-content>p{
+        font-size:17px;
+    }
+
+    .hero-highlights{
+        flex-direction:column;
+    }
+
+    .hero-highlights>div{
+        border-right:0;
+        border-bottom:1px solid rgba(255,255,255,.25);
+        padding:7px;
+    }
+
+    .hero-highlights>div:last-child{
+        border-bottom:0;
+    }
+
+    .program-info{
+        grid-template-columns:1fr;
+    }
+
+    .program-info>div{
+        border-right:0;
+        border-bottom:1px solid #ddd;
+    }
+
+    .program-info>div:last-child{
+        border-bottom:0;
+    }
+
+    .method-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-logo{
+        width:190px;
+        height:190px;
+    }
+
+    .registration-container{
+        grid-template-columns:1fr;
+    }
+
+    .registration-form h3{
+        font-size:34px;
+    }
+
+    .cta-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section{
+        padding:45px 0;
+    }
+
+    .section-heading h2,
+    .about-content h2{
+        font-size:30px;
+    }
+
+    .program-card h3{
+        font-size:25px;
+    }
+}
+
+
+@media(max-width:430px){
+
+    .container{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .logo>span:last-child{
+        font-size:20px;
+    }
+
+    .logo-symbol{
+        width:39px;
+        height:39px;
+        font-size:29px;
+    }
+
+    .logo-subtitle{
+        display:none!important;
+    }
+
+    .hero{
+        min-height:280px;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+
+    .hero-content>p{
+        font-size:16px;
+    }
+
+    .btn{
+        width:100%;
+        max-width:230px;
+    }
+
+    .hero-highlights strong{
+        font-size:23px;
+    }
+
+    .registration-form h3{
+        font-size:31px;
+    }
+
+    .form-group input,
+    .form-group select{
+        height:53px;
+    }
+
+    .registration-form>.btn{
+        width:150px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+    <div class="container nav-container">
+
+        <a href="Front.html" class="logo">
+
+            <span class="logo-symbol">+</span>
+
+            <span>
+
+                <span class="logo-text">
+                    BioMed <strong>Hub</strong>
+                </span>
+
+                <span class="logo-subtitle">
+                    BIOMEDICAL ENGINEERING TRAINING
+                </span>
+
+            </span>
+
+        </a>
+
+
+        <nav class="navbar" id="navbar">
+
+            <a href="Front.html"
+               class="nav-link active">
+                Home
+            </a>
+
+            <a href="#program"
+               class="nav-link">
+                Program
+            </a>
+
+            <a href="equipment.html"
+               class="nav-link">
+                Equipment
+            </a>
+
+            <a href="#curriculum"
+               class="nav-link">
+                Curriculum
+            </a>
+
+            <a href="#about"
+               class="nav-link">
+                About
+            </a>
+
+            <a href="#contact"
+               class="nav-link">
+                Contact
+            </a>
+
+            <a href="#register"
+               class="nav-register">
+                Register Now
+            </a>
+
+        </nav>
+
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open Menu">
+
+            ☰
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                BIOMEDICAL ENGINEERING TRAINING
+            </span>
+
+            <h1>
+                Build Your Career
+                in <span>Biomedical Engineering</span>
+            </h1>
+
+            <p>
+                Learn medical equipment, clinical applications,
+                biomedical maintenance, troubleshooting and
+                practical healthcare technology through
+                industry-focused training.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#register"
+                   class="btn btn-primary">
+                    Register Now →
+                </a>
+
+                <a href="equipment.html"
+                   class="btn btn-outline">
+                    Explore Equipment →
+                </a>
+
+            </div>
+
+
+            <div class="hero-highlights">
+
+                <div>
+                    <strong>16+</strong>
+                    <span>Medical Equipment</span>
+                </div>
+
+                <div>
+                    <strong>100%</strong>
+                    <span>Practical Focus</span>
+                </div>
+
+                <div>
+                    <strong>1:1</strong>
+                    <span>Technical Guidance</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROGRAM INTRO
+===================================================== -->
+
+<section class="program-intro">
+
+    <div class="container">
+
+        <p>
+            PRACTICAL • TECHNICAL • CAREER-FOCUSED
+        </p>
+
+        <h2>
+            A Complete Learning Path for
+            <span>Future Biomedical Engineers</span>
+        </h2>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROGRAM
+===================================================== -->
+
+<section class="section" id="program">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                ONLINE TRAINING PROGRAM
+            </span>
+
+            <h2>
+                Biomedical Engineering
+                <span>Technical Program</span>
+            </h2>
+
+            <p>
+                A structured learning program designed to
+                develop technical knowledge and practical
+                understanding of medical equipment.
+            </p>
+
+        </div>
+
+
+        <div class="program-grid">
+
+            <div class="program-card">
+
+                <h3>
+                    Biomedical Fundamentals
+                </h3>
+
+                <p>
+                    Understand biomedical engineering
+                    principles, healthcare technology and
+                    clinical environments.
+                </p>
+
+            </div>
+
+
+            <div class="program-card">
+
+                <h3>
+                    Medical Equipment
+                </h3>
+
+                <p>
+                    Learn working principles, components,
+                    operation, maintenance and
+                    troubleshooting.
+                </p>
+
+                <a href="equipment.html"
+                   class="card-link">
+                    View Equipment →
+                </a>
+
+            </div>
+
+
+            <div class="program-card">
+
+                <h3>
+                    Clinical Applications
+                </h3>
+
+                <p>
+                    Understand how biomedical equipment
+                    is used in real healthcare environments.
+                </p>
+
+            </div>
+
+
+            <div class="program-card">
+
+                <h3>
+                    Career Development
+                </h3>
+
+                <p>
+                    Develop technical confidence and
+                    prepare for biomedical engineering
+                    career opportunities.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="program-info">
+
+            <div>
+
+                <span>
+                    TRAINING MODE
+                </span>
+
+                <strong>
+                    Online + Practical
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>
+                    EQUIPMENT
+                </span>
+
+                <strong>
+                    16+ Devices
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>
+                    CERTIFICATION
+                </span>
+
+                <strong>
+                    Course Certificate
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     EQUIPMENT
+===================================================== -->
+
+<section class="section equipment-preview">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                PRACTICAL TRAINING
+            </span>
+
+            <h2>
+                Learn with
+                <span>Medical Equipment</span>
+            </h2>
+
+            <p>
+                Explore the medical equipment included
+                in the BioMed Hub practical learning program.
+            </p>
+
+            <a href="equipment.html"
+               class="btn btn-primary">
+                View All Medical Equipment →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CURRICULUM
+===================================================== -->
+
+<section class="section curriculum-section"
+         id="curriculum">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                COURSE CURRICULUM
+            </span>
+
+            <h2>
+                What You Will
+                <span>Learn</span>
+            </h2>
+
+            <p>
+                Build your biomedical engineering knowledge
+                step by step with technical and practical
+                learning modules.
+            </p>
+
+        </div>
+
+
+        <div class="curriculum">
+
+            <div class="curriculum-item">
+
+                <div class="module-number">
+                    01
+                </div>
+
+                <div>
+
+                    <h3>
+                        Introduction to Biomedical Engineering
+                    </h3>
+
+                    <p>
+                        Biomedical engineering fundamentals,
+                        healthcare technology and career
+                        opportunities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="curriculum-item">
+
+                <div class="module-number">
+                    02
+                </div>
+
+                <div>
+
+                    <h3>
+                        Hospital Departments & Biomedical Engineer Roles
+                    </h3>
+
+                    <p>
+                        ICU, OT, diagnostics, radiology,
+                        laboratory and biomedical engineering
+                        responsibilities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="curriculum-item">
+
+                <div class="module-number">
+                    03
+                </div>
+
+                <div>
+
+                    <h3>
+                        Medical Equipment Safety
+                    </h3>
+
+                    <p>
+                        Electrical safety, risk awareness,
+                        preventive maintenance and basic
+                        medical device safety concepts.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="curriculum-item">
+
+                <div class="module-number">
+                    04
+                </div>
+
+                <div>
+
+                    <h3>
+                        Equipment Operation & Troubleshooting
+                    </h3>
+
+                    <p>
+                        Systematic fault finding, preventive
+                        maintenance and basic troubleshooting.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="curriculum-item">
+
+                <div class="module-number">
+                    05
+                </div>
+
+                <div>
+
+                    <h3>
+                        AI in Healthcare
+                    </h3>
+
+                    <p>
+                        Introduction to artificial intelligence,
+                        healthcare applications and biomedical
+                        data.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="curriculum-item">
+
+                <div class="module-number">
+                    06
+                </div>
+
+                <div>
+
+                    <h3>
+                        Biomedical Data Analysis
+                    </h3>
+
+                    <p>
+                        Basic data handling, visualization and
+                        healthcare analytics concepts.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     METHODOLOGY
+===================================================== -->
+
+<section class="section methodology">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                OUR APPROACH
+            </span>
+
+            <h2>
+                Learn.
+                <span>Practice. Grow.</span>
+            </h2>
+
+            <p>
+                Our learning approach connects theoretical
+                concepts with practical biomedical applications.
+            </p>
+
+        </div>
+
+
+        <div class="method-grid">
+
+            <div class="method-card">
+
+                <span>01</span>
+
+                <h3>
+                    Learn Fundamentals
+                </h3>
+
+                <p>
+                    Build strong biomedical engineering
+                    fundamentals.
+                </p>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <span>02</span>
+
+                <h3>
+                    Understand Equipment
+                </h3>
+
+                <p>
+                    Explore medical device working principles
+                    and clinical applications.
+                </p>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <span>03</span>
+
+                <h3>
+                    Practice
+                </h3>
+
+                <p>
+                    Apply knowledge through demonstrations,
+                    assignments and projects.
+                </p>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <span>04</span>
+
+                <h3>
+                    Build Your Career
+                </h3>
+
+                <p>
+                    Develop technical confidence for
+                    industry opportunities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section class="section about-section"
+         id="about">
+
+    <div class="container about-container">
+
+        <div class="about-logo">
+
+            <span>+</span>
+
+            <strong>
+                BioMed
+            </strong>
+
+            <small>
+                HUB
+            </small>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <span class="section-tag">
+                ABOUT BIOMED HUB
+            </span>
+
+            <h2>
+                Bridging the Gap Between
+                <span>Classroom & Industry</span>
+            </h2>
+
+            <p>
+                BioMed Hub is an online training initiative
+                focused on helping biomedical engineering
+                students and graduates gain practical
+                technical knowledge.
+            </p>
+
+            <p>
+                Our programs combine biomedical fundamentals,
+                medical equipment learning, practical
+                demonstrations, troubleshooting concepts,
+                projects and career preparation.
+            </p>
+
+            <a href="#register"
+               class="btn btn-primary">
+                Start Learning →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     REGISTRATION
+===================================================== -->
+
+<section class="section registration-section"
+         id="register">
+
+    <div class="container registration-container">
+
+
+        <div class="registration-content">
+
+            <span class="section-tag">
+                JOIN BIOMED HUB
+            </span>
+
+            <h2>
+                Start Your
+                <span>Biomedical Journey</span>
+            </h2>
+
+            <p>
+                Register your interest in the training
+                program by submitting the enquiry form.
+            </p>
+
+            <div class="registration-points">
+
+                <span>
+                    ✓ Practical Equipment Learning
+                </span>
+
+                <span>
+                    ✓ Technical Training
+                </span>
+
+                <span>
+                    ✓ Course Certificate
+                </span>
+
+                <span>
+                    ✓ Career-Focused Learning
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             REGISTRATION FORM
+        ================================================= -->
+
+        <form class="registration-form"
+              id="registrationForm">
+
+            <h3>
+                Register / Enquire
+            </h3>
+
+
+            <div class="form-group">
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phone">
+                    WhatsApp Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter your WhatsApp number"
+                    inputmode="numeric"
+                    autocomplete="tel"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="qualification">
+                    Qualification
+                </label>
+
+                <select
+                    id="qualification"
+                    name="qualification"
+                    required>
+
+                    <option value="">
+                        Select qualification
+                    </option>
+
+                    <option value="B.E / B.Tech Biomedical Engineering">
+                        B.E / B.Tech Biomedical Engineering
+                    </option>
+
+                    <option value="Diploma Biomedical Engineering">
+                        Diploma Biomedical Engineering
+                    </option>
+
+                    <option value="M.E / M.Tech Biomedical Engineering">
+                        M.E / M.Tech Biomedical Engineering
+                    </option>
+
+                    <option value="Healthcare / Medical Electronics">
+                        Healthcare / Medical Electronics
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="What would you like to learn?"></textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="btn btn-primary">
+
+                Submit Enquiry →
+
+            </button>
+
+
+            <p id="registrationMessage"></p>
+You will be redirected to our Microsoft application form to complete your application.
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section class="section contact-section"
+         id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                CONTACT BIOMED HUB
+            </span>
+
+            <h2>
+                Let's Connect
+                <span>With You</span>
+            </h2>
+
+            <p>
+                Have questions about our biomedical engineering
+                training program? Contact us directly.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    💬
+                </div>
+
+                <h3>
+                    WhatsApp
+                </h3>
+
+                <p>
+
+                    <a href="https://wa.me/919751813346"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        +91 97518 13346
+
+                    </a>
+
+                </p>
+
+                <a href="https://wa.me/919751813346"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+
+                    Chat on WhatsApp
+
+                </a>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    📍
+                </div>
+
+                <h3>
+                    Location
+                </h3>
+
+                <p>
+                    Tamilnadu
+                </p>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    ⚕
+                </div>
+
+                <h3>
+                    Medical Equipment
+                </h3>
+
+                <p>
+                    16+ Equipment Learning
+                </p>
+
+                <a href="equipment.html"
+                   class="btn btn-primary">
+
+                    Explore Equipment
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="cta">
+
+    <div class="container cta-container">
+
+        <div>
+
+            <span>
+                BIOMED HUB
+            </span>
+
+            <h2>
+                Your Skills.
+                Your Future.
+                <strong>Healthcare Technology.</strong>
+            </h2>
+
+        </div>
+
+        <a href="#register"
+           class="btn btn-white">
+
+            Join the Program →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-brand">
+
+            <a href="Front.html"
+               class="logo">
+
+                <span class="logo-symbol">
+                    +
+                </span>
+
+                <span>
+
+                    <span class="logo-text">
+                        BioMed <strong>Hub</strong>
+                    </span>
+
+                    <span class="logo-subtitle">
+                        BIOMEDICAL ENGINEERING TRAINING
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <p>
+                Practical biomedical engineering
+                training for the next generation
+                of healthcare technology professionals.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Programs
+            </h3>
+
+            <a href="#program">
+                Online Training
+            </a>
+
+            <a href="equipment.html">
+                Equipment Training
+            </a>
+
+            <a href="#curriculum">
+                Curriculum
+            </a>
+
+            <a href="#register">
+                Registration
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Company
+            </h3>
+
+            <a href="#about">
+                About BioMed Hub
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+            <a href="#">
+                Privacy Policy
+            </a>
+
+            <a href="#">
+                Terms & Conditions
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                Tamilnadu
+            </p>
+
+            <p>
+
+                <a href="https://wa.me/919751813346"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    WhatsApp: +91 97518 13346
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <div class="container">
+
+            <p>
+
+                © <span id="year"></span>
+                BioMed Hub.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.getElementById("navbar");
+
+if (menuToggle && navbar) {
+
+    menuToggle.addEventListener("click", function () {
+
+        navbar.classList.toggle("active");
+
+    });
+
+
+    document.querySelectorAll(".nav-link, .nav-register")
+        .forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                navbar.classList.remove("active");
+
+            });
+
+        });
+
+}
+
+
+/* =====================================================
+   HEADER SCROLL EFFECT
+===================================================== */
+
+window.addEventListener("scroll", function () {
+
+    const header = document.querySelector(".header");
+
+    if (window.scrollY > 20) {
+
+        header.classList.add("scrolled");
+
+    } else {
+
+        header.classList.remove("scrolled");
+
+    }
+
+});
+
+
+/* =====================================================
+   COPYRIGHT YEAR
+===================================================== */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* =====================================================
+   MICROSOFT FORMS SUBMISSION
+===================================================== */
+
+const registrationForm =
+    document.getElementById("registrationForm");
+
+const registrationMessage =
+    document.getElementById("registrationMessage");
+
+
+registrationForm.addEventListener("submit", function(event) {
+
+    /*
+       Stop the old WhatsApp submission behavior.
+    */
+
+    event.preventDefault();
+
+
+    /*
+       Validate the form first.
+    */
+
+    if (!registrationForm.checkValidity()) {
+
+        registrationForm.reportValidity();
+
+        return;
+
+    }
+
+
+    /*
+       Microsoft Forms response page.
+    */
+
+    const microsoftFormsURL =
+        "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAN__mbuIWhUOFRNTk9STkNMSEdLNE02WTVTWlhRS0FaMi4u";
+
+
+    /*
+       Open Microsoft Forms instead of WhatsApp.
+    */
+
+    window.location.href = microsoftFormsURL;
+
+});
+
+</script>
+
+
+</body>
+
+</html>
+```

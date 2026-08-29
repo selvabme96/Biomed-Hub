@@ -1,0 +1,1881 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Careers | BioMed Hub
+    </title>
+
+    <meta name="description"
+          content="Join BioMed Hub as an Online Biomedical Trainer. Work from home and help biomedical engineering students develop practical medical equipment knowledge and technical skills.">
+
+    <meta name="keywords"
+          content="Biomedical Trainer Jobs, Biomedical Engineering Jobs, Online Biomedical Trainer, Work From Home Biomedical Job, Biomedical Fresher Jobs, BioMed Hub Careers">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+          rel="stylesheet">
+
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Lato", Arial, sans-serif;
+            background: #ffffff;
+            color: #111111;
+            font-size: 18px;
+            line-height: 1.55;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        /* =====================================================
+           CONTAINER
+        ===================================================== */
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+
+            position: sticky;
+            top: 0;
+
+            z-index: 1000;
+
+            transition: 0.3s ease;
+        }
+
+        .header.scrolled {
+            box-shadow:
+                0 2px 12px
+                rgba(0, 0, 0, 0.10);
+        }
+
+        .header-container {
+            min-height: 105px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 40px;
+        }
+
+
+        /* =====================================================
+           LOGO
+        ===================================================== */
+
+        .logo {
+            display: flex;
+            align-items: center;
+
+            gap: 10px;
+
+            white-space: nowrap;
+        }
+
+        .logo-symbol {
+            width: 55px;
+            height: 55px;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #12a8c0;
+            color: #ffffff;
+
+            font-size: 42px;
+            font-weight: 900;
+
+            line-height: 1;
+        }
+
+        .logo-text {
+            font-size: 29px;
+            line-height: 1;
+
+            color: #222222;
+
+            font-weight: 400;
+        }
+
+        .logo-text strong {
+            font-weight: 900;
+            color: #12a8c0;
+        }
+
+        .logo-subtitle {
+            display: block;
+
+            margin-top: 5px;
+
+            font-size: 10px;
+            letter-spacing: 2px;
+
+            color: #777777;
+
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+
+            gap: 31px;
+        }
+
+        .nav-link {
+            font-size: 17px;
+            color: #111111;
+
+            padding: 40px 0;
+
+            position: relative;
+
+            transition: color 0.2s ease;
+
+            white-space: nowrap;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #12a8c0;
+        }
+
+        .nav-link.active::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            right: 0;
+
+            bottom: 27px;
+
+            height: 2px;
+
+            background: #12a8c0;
+        }
+
+
+        /* =====================================================
+           ENQUIRE BUTTON
+        ===================================================== */
+
+        .nav-register {
+            background: #438de3;
+            color: #ffffff;
+
+            padding: 12px 20px;
+
+            border-radius: 3px;
+
+            font-size: 16px;
+            font-weight: 700;
+
+            transition: 0.2s ease;
+        }
+
+        .nav-register:hover {
+            background: #2675cc;
+        }
+
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        .menu-toggle {
+            display: none;
+
+            border: 0;
+            background: transparent;
+
+            font-size: 30px;
+
+            cursor: pointer;
+
+            color: #111111;
+        }
+
+
+        /* =====================================================
+           PAGE BANNER
+        ===================================================== */
+
+        .page-banner {
+            width: 100%;
+            height: 300px;
+
+            position: relative;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(0, 35, 50, 0.72),
+                    rgba(0, 35, 50, 0.72)
+                ),
+
+                url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1800&q=80")
+                center / cover no-repeat;
+        }
+
+        .page-banner-content {
+            text-align: center;
+            color: #ffffff;
+
+            padding: 20px;
+        }
+
+        .page-banner-content h1 {
+            font-size: 42px;
+
+            font-weight: 900;
+
+            margin-bottom: 8px;
+        }
+
+        .page-banner-content p {
+            font-size: 20px;
+        }
+
+
+        /* =====================================================
+           BREADCRUMB
+        ===================================================== */
+
+        .breadcrumb-wrapper {
+            padding-top: 24px;
+        }
+
+        .breadcrumb {
+            padding-bottom: 15px;
+
+            border-bottom: 1px solid #cfcfcf;
+
+            font-size: 18px;
+        }
+
+        .breadcrumb a:hover {
+            color: #12a8c0;
+        }
+
+
+        /* =====================================================
+           CAREERS SECTION
+        ===================================================== */
+
+        .careers-section {
+            padding: 55px 0 75px;
+        }
+
+        .careers-grid {
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1.35fr)
+                minmax(390px, 0.85fr);
+
+            gap: 70px;
+
+            align-items: start;
+        }
+
+
+        /* =====================================================
+           CAREER CONTENT
+        ===================================================== */
+
+        .career-content h2 {
+            color: #12a6b8;
+
+            font-size: 34px;
+
+            line-height: 1.25;
+
+            font-weight: 900;
+
+            margin-bottom: 18px;
+        }
+
+        .career-content h3 {
+            color: #12a6b8;
+
+            font-size: 27px;
+
+            line-height: 1.3;
+
+            font-weight: 900;
+
+            margin-top: 30px;
+
+            margin-bottom: 13px;
+        }
+
+        .career-content p {
+            font-size: 18px;
+
+            line-height: 1.6;
+
+            margin-bottom: 18px;
+
+            color: #222222;
+        }
+
+        .career-content ul {
+            padding-left: 23px;
+
+            margin-bottom: 22px;
+        }
+
+        .career-content li {
+            font-size: 18px;
+
+            line-height: 1.55;
+
+            margin-bottom: 9px;
+        }
+
+        .career-content strong {
+            font-weight: 900;
+        }
+
+
+        /* =====================================================
+           JOB HIGHLIGHT
+        ===================================================== */
+
+        .job-highlight {
+            margin: 25px 0 30px;
+
+            padding: 25px 27px;
+
+            background: #f3f8fa;
+
+            border-left: 5px solid #12a8c0;
+
+            border-radius: 5px;
+        }
+
+        .job-highlight h3 {
+            margin-top: 0;
+
+            margin-bottom: 15px;
+
+            font-size: 26px;
+        }
+
+        .job-detail {
+            display: flex;
+
+            gap: 10px;
+
+            margin-bottom: 8px;
+
+            font-size: 17px;
+        }
+
+        .job-detail strong {
+            min-width: 125px;
+        }
+
+
+        /* =====================================================
+           RESPONSIBILITIES
+        ===================================================== */
+
+        .responsibility-list {
+            list-style: none;
+
+            padding-left: 0;
+        }
+
+        .responsibility-list li {
+            position: relative;
+
+            padding-left: 27px;
+        }
+
+        .responsibility-list li::before {
+            content: "✓";
+
+            position: absolute;
+
+            left: 0;
+
+            color: #12a8c0;
+
+            font-weight: 900;
+        }
+
+
+        /* =====================================================
+           APPLICATION FORM
+        ===================================================== */
+
+        .application-wrapper {
+            width: 100%;
+        }
+
+        .application-box {
+            border: 1px solid #dddddd;
+
+            border-radius: 9px;
+
+            padding: 30px;
+
+            background: #ffffff;
+
+            box-shadow:
+                0 7px 25px
+                rgba(0, 0, 0, 0.06);
+        }
+
+        .application-box h2 {
+            color: #12a6b8;
+
+            font-size: 30px;
+
+            line-height: 1.25;
+
+            font-weight: 900;
+
+            margin-bottom: 8px;
+        }
+
+        .application-box > p {
+            color: #555555;
+
+            font-size: 16px;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* =====================================================
+           FORM FIELDS
+        ===================================================== */
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+
+            margin-bottom: 7px;
+
+            font-size: 16px;
+
+            font-weight: 700;
+
+            color: #222222;
+        }
+
+        .required {
+            color: #d22d2d;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+
+            height: 53px;
+
+            border: 1px solid #a8a8a8;
+
+            border-radius: 6px;
+
+            background: #ffffff;
+
+            color: #333333;
+
+            font-family: "Lato", Arial, sans-serif;
+
+            font-size: 17px;
+
+            padding: 13px 17px;
+
+            outline: none;
+
+            transition:
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #438de3;
+
+            box-shadow:
+                0 0 0 3px
+                rgba(67, 141, 227, 0.10);
+        }
+
+        .form-group input::placeholder {
+            color: #aaaaaa;
+        }
+
+
+        /* =====================================================
+           SUBMIT BUTTON
+        ===================================================== */
+
+        .submit-button {
+            width: 100%;
+
+            border: none;
+
+            background: #438de3;
+
+            color: #ffffff;
+
+            padding: 14px 25px;
+
+            border-radius: 28px;
+
+            font-family: "Lato", Arial, sans-serif;
+
+            font-size: 18px;
+
+            font-weight: 900;
+
+            cursor: pointer;
+
+            transition: 0.2s ease;
+        }
+
+        .submit-button:hover {
+            background: #2675cc;
+
+            transform: translateY(-1px);
+        }
+
+        .form-note {
+            text-align: center;
+
+            margin-top: 14px;
+
+            font-size: 14px;
+
+            color: #777777;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .career-cta {
+            padding: 45px 20px;
+
+            background: #f3f8fa;
+
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+
+            text-align: center;
+        }
+
+        .career-cta h2 {
+            color: #12a6b8;
+
+            font-size: 34px;
+
+            font-weight: 900;
+
+            margin-bottom: 10px;
+        }
+
+        .career-cta p {
+            max-width: 760px;
+
+            margin: 0 auto;
+
+            font-size: 18px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .footer {
+            background: #ffffff;
+
+            border-top: 1px solid #dddddd;
+
+            padding-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns:
+                1.5fr
+                1fr
+                1fr
+                1fr;
+
+            gap: 40px;
+
+            padding-bottom: 35px;
+        }
+
+        .footer h3 {
+            font-size: 20px;
+
+            margin-bottom: 15px;
+
+            color: #12a6b8;
+
+            font-weight: 900;
+        }
+
+        .footer p {
+            font-size: 16px;
+
+            margin-bottom: 7px;
+        }
+
+        .footer a {
+            display: block;
+
+            font-size: 16px;
+
+            margin-bottom: 8px;
+        }
+
+        .footer a:hover {
+            color: #12a6b8;
+        }
+
+        .footer-brand p {
+            max-width: 330px;
+
+            margin-top: 15px;
+
+            color: #555555;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #eeeeee;
+
+            padding: 17px 0;
+
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+
+            font-size: 14px;
+
+            color: #666666;
+        }
+
+
+        /* =====================================================
+           BACK TO TOP
+        ===================================================== */
+
+        #backToTop {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 45px;
+            height: 45px;
+
+            border: none;
+
+            border-radius: 50%;
+
+            background: #438de3;
+
+            color: #ffffff;
+
+            font-size: 22px;
+
+            cursor: pointer;
+
+            opacity: 0;
+
+            visibility: hidden;
+
+            transform: translateY(10px);
+
+            transition: 0.3s ease;
+
+            z-index: 999;
+        }
+
+        #backToTop.visible {
+            opacity: 1;
+
+            visibility: visible;
+
+            transform: translateY(0);
+        }
+
+
+        /* =====================================================
+           TABLET
+        ===================================================== */
+
+        @media (max-width: 1000px) {
+
+            .header-container {
+                min-height: 85px;
+            }
+
+            .navbar {
+                gap: 18px;
+            }
+
+            .nav-link {
+                font-size: 15px;
+            }
+
+            .careers-grid {
+                grid-template-columns: 1fr;
+
+                gap: 45px;
+            }
+
+            .application-wrapper {
+                max-width: 650px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 760px) {
+
+            body {
+                font-size: 16px;
+            }
+
+            .header-container {
+                min-height: 75px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .navbar {
+                position: absolute;
+
+                top: 75px;
+
+                left: 0;
+                right: 0;
+
+                background: #ffffff;
+
+                border-top: 1px solid #eeeeee;
+
+                box-shadow:
+                    0 5px 15px
+                    rgba(0, 0, 0, 0.10);
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 0;
+
+                padding: 10px 20px 20px;
+            }
+
+            .navbar.active {
+                display: flex;
+            }
+
+            .nav-link {
+                padding: 13px 0;
+
+                border-bottom: 1px solid #eeeeee;
+            }
+
+            .nav-link.active::after {
+                display: none;
+            }
+
+            .nav-register {
+                text-align: center;
+
+                margin-top: 12px;
+            }
+
+            .logo-symbol {
+                width: 43px;
+                height: 43px;
+
+                font-size: 32px;
+            }
+
+            .logo-text {
+                font-size: 23px;
+            }
+
+            .page-banner {
+                height: 230px;
+            }
+
+            .page-banner-content h1 {
+                font-size: 31px;
+            }
+
+            .page-banner-content p {
+                font-size: 16px;
+            }
+
+            .breadcrumb-wrapper {
+                padding-top: 18px;
+            }
+
+            .breadcrumb {
+                font-size: 15px;
+            }
+
+            .careers-section {
+                padding: 35px 0 50px;
+            }
+
+            .career-content h2 {
+                font-size: 28px;
+            }
+
+            .career-content h3 {
+                font-size: 25px;
+            }
+
+            .career-content p,
+            .career-content li {
+                font-size: 17px;
+            }
+
+            .application-box {
+                padding: 23px 20px;
+            }
+
+            .application-box h2 {
+                font-size: 27px;
+            }
+
+            .career-cta h2 {
+                font-size: 28px;
+            }
+
+            .career-cta p {
+                font-size: 17px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+
+                gap: 25px;
+            }
+
+        }
+
+
+        /* =====================================================
+           SMALL MOBILE
+        ===================================================== */
+
+        @media (max-width: 430px) {
+
+            .container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .logo-text {
+                font-size: 20px;
+            }
+
+            .logo-symbol {
+                width: 39px;
+                height: 39px;
+
+                font-size: 29px;
+            }
+
+            .page-banner {
+                height: 200px;
+            }
+
+            .page-banner-content h1 {
+                font-size: 27px;
+            }
+
+            .career-content h2 {
+                font-size: 25px;
+            }
+
+            .career-content h3 {
+                font-size: 23px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header"
+        id="header">
+
+    <div class="container header-container">
+
+
+        <!-- LOGO -->
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo-symbol">
+                +
+            </span>
+
+            <span>
+
+                <span class="logo-text">
+                    BioMed <strong>Hub</strong>
+                </span>
+
+                <span class="logo-subtitle">
+                    BIOMEDICAL ENGINEERING TRAINING
+                </span>
+
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navbar"
+             id="navbar">
+
+
+            <a href="index.html"
+               class="nav-link">
+
+                Home
+
+            </a>
+
+
+            <a href="service.html"
+               class="nav-link">
+
+                Services
+
+            </a>
+
+
+            <a href="equipment.html"
+               class="nav-link">
+
+                Training
+
+            </a>
+
+
+            <a href="careers.html"
+               class="nav-link active">
+
+                Careers
+
+            </a>
+
+
+            <a href="index.html#about"
+               class="nav-link">
+
+                About Us
+
+            </a>
+
+
+            <a href="index.html#contact"
+               class="nav-link">
+
+                Contact Us
+
+            </a>
+
+
+            <a href="index.html#register"
+               class="nav-register">
+
+                Enquire Now
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open Menu"
+                aria-expanded="false">
+
+            ☰
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     PAGE BANNER
+===================================================== -->
+
+<section class="page-banner">
+
+    <div class="page-banner-content">
+
+        <h1>
+            Careers at BioMed Hub
+        </h1>
+
+        <p>
+            Teach • Guide • Inspire • Work From Home
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     BREADCRUMB
+===================================================== -->
+
+<div class="container breadcrumb-wrapper">
+
+    <div class="breadcrumb">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        //
+
+        Careers
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     CAREERS CONTENT
+===================================================== -->
+
+<section class="careers-section">
+
+    <div class="container careers-grid">
+
+
+        <!-- =================================================
+             LEFT SIDE – JOB DESCRIPTION
+        ================================================== -->
+
+        <div class="career-content">
+
+            <h2>
+                Biomedical Trainer – Online / Work From Home
+            </h2>
+
+            <p>
+
+                <strong>BioMed Hub</strong> is looking for
+                enthusiastic biomedical engineering graduates
+                and early-career professionals who are interested
+                in sharing their technical knowledge with students
+                and aspiring biomedical engineers.
+
+            </p>
+
+
+            <div class="job-highlight">
+
+                <h3>
+                    Position Overview
+                </h3>
+
+                <div class="job-detail">
+                    <strong>Position:</strong>
+                    <span>Biomedical Trainer</span>
+                </div>
+
+                <div class="job-detail">
+                    <strong>Work Mode:</strong>
+                    <span>Online / Work From Home</span>
+                </div>
+
+                <div class="job-detail">
+                    <strong>Experience:</strong>
+                    <span>Fresher – 1 Year</span>
+                </div>
+
+                <div class="job-detail">
+                    <strong>Field:</strong>
+                    <span>Biomedical Engineering</span>
+                </div>
+
+            </div>
+
+
+            <h3>
+                Who Can Apply?
+            </h3>
+
+            <p>
+
+               Mainly focused on freelancer candidates and intern mentoring, this program offers short‑term biomedical training.  
+Designed for students, fresh graduates, and early professionals with up to one year of experience.  
+Flexible formats available: 1‑week, 3‑day, or 5‑day intensive sessions (2-3 hrs).
+
+            </p>
+
+
+            <h3>
+                Preferred Knowledge
+            </h3>
+
+            <ul>
+
+                <li>
+                    Basic understanding of biomedical engineering
+                    and medical equipment
+                </li>
+
+                <li>
+                    Knowledge of commonly used hospital equipment
+                    and their working principles
+                </li>
+
+                <li>
+                    Interest in medical equipment operation,
+                    maintenance and troubleshooting
+                </li>
+
+                <li>
+                    Ability to explain technical concepts in a
+                    simple and understandable manner
+                </li>
+
+                <li>
+                    Good communication and presentation skills
+                </li>
+
+                <li>
+                    Willingness to learn and continuously improve
+                    technical knowledge
+                </li>
+
+            </ul>
+
+
+            <h3>
+                Key Responsibilities
+            </h3>
+
+            <ul class="responsibility-list">
+
+                <li>
+                    Conduct online knowledge-transfer sessions
+                    for biomedical engineering learners
+                </li>
+
+                <li>
+                    Explain biomedical equipment concepts,
+                    working principles and applications
+                </li>
+
+                <li>
+                    Demonstrate technical concepts through
+                    presentations, videos and practical examples
+                </li>
+
+                <li>
+                    Discuss basic troubleshooting and preventive
+                    maintenance concepts
+                </li>
+
+                <li>
+                    Support learners with technical questions
+                    and doubts
+                </li>
+
+                <li>
+                    Help learners understand career opportunities
+                    in biomedical engineering
+                </li>
+
+            </ul>
+
+
+            <h3>
+                Why Join BioMed Hub?
+            </h3>
+
+            <ul>
+
+                <li>
+                    Work remotely from your preferred location
+                </li>
+
+                <li>
+                    Opportunity to develop online teaching and
+                    technical communication skills
+                </li>
+
+                <li>
+                    Gain experience in biomedical technical
+                    training and knowledge transfer
+                </li>
+
+                <li>
+                    Connect with biomedical engineering learners
+                    and professionals
+                </li>
+
+                <li>
+                    Contribute to practical biomedical education
+                    and career development
+                </li>
+
+            </ul>
+
+
+            <h3>
+                Important Information
+            </h3>
+
+            <p>
+
+                This opportunity is focused on <strong>online
+                biomedical training and knowledge transfer</strong>.
+                Applicants should be genuinely interested in
+                teaching, mentoring and sharing biomedical
+                engineering knowledge.
+
+            </p>
+
+            <p>
+
+                Candidates are encouraged to apply if they have
+                a strong interest in biomedical equipment,
+                technical training and professional development,
+                even if they are at the beginning of their career.
+
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             RIGHT SIDE – APPLICATION
+        ================================================== -->
+
+        <div class="application-wrapper">
+
+            <div class="application-box">
+
+                <h2>
+                    Apply Now
+                </h2>
+
+                <p>
+                    Complete the details below to apply for
+                    the Biomedical Trainer opportunity.
+                </p>
+
+
+                <!--
+                    The form redirects to Microsoft Forms.
+                    The actual application fields are collected
+                    on the Microsoft Forms page.
+                -->
+
+<form
+    id="careerForm"
+    action="https://forms.cloud.microsoft/r/evULY2YfzT"
+    method="get"
+    target="_blank">
+
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Name
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Mail ID
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required>
+
+                    </div>
+
+
+                    <!-- CURRENT ROLE -->
+
+                    <div class="form-group">
+
+                        <label for="role">
+                            Current Role
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="role"
+                            name="role"
+                            placeholder="Example: Student / Biomedical Engineer"
+                            required>
+
+                    </div>
+
+
+                    <!-- EXPERIENCE -->
+
+                    <div class="form-group">
+
+                        <label for="experience">
+                            Experience As
+                            <span class="required">*</span>
+                        </label>
+
+                        <select
+                            id="experience"
+                            name="experience"
+                            required>
+
+                            <option value="">
+                                Select your experience
+                            </option>
+
+                            <option value="Fresher">
+                                Fresher
+                            </option>
+
+                            <option value="1 Year">
+                                One Year
+                            </option>
+
+                            <option value="Other">
+                                Other / More than 1 Year
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+               
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        class="submit-button">
+
+                        Submit Application
+
+                    </button>
+
+
+                    <p class="form-note">
+
+                        You will be redirected to our Microsoft
+                        application form to complete your application.
+
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="career-cta">
+
+    <div class="container">
+
+        <h2>
+            Interested in Teaching Biomedical Engineering?
+        </h2>
+
+        <p>
+
+            Share your biomedical knowledge, develop your
+            technical communication skills and help the next
+            generation of biomedical engineers.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+            <a href="index.html"
+               class="logo">
+
+                <span class="logo-symbol">
+                    +
+                </span>
+
+                <span>
+
+                    <span class="logo-text">
+                        BioMed <strong>Hub</strong>
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <p>
+
+                Practical biomedical engineering training
+                for students, graduates and healthcare
+                technology professionals.
+
+            </p>
+
+        </div>
+
+
+        <!-- SERVICES -->
+
+        <div>
+
+            <h3>
+                Services
+            </h3>
+
+            <a href="service.html#biomedical-internship">
+                Biomedical Internship
+            </a>
+
+            <a href="service.html#online-knowledge-transfer">
+                Online Knowledge Transfer
+            </a>
+
+            <a href="service.html#placement-mentoring">
+                Placement Mentoring
+            </a>
+
+        </div>
+
+
+        <!-- TRAINING -->
+
+        <div>
+
+            <h3>
+                Training
+            </h3>
+
+            <a href="equipment.html">
+                Medical Equipment
+            </a>
+
+            <a href="index.html#curriculum">
+                Curriculum
+            </a>
+
+            <a href="index.html#program">
+                Training Program
+            </a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div>
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                India
+            </p>
+
+            <p>
+                WhatsApp Only
+            </p>
+
+            <a
+                href="https://wa.me/919751813346"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                +91 97518 13346
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <div class="container">
+
+            <p>
+
+                © <span id="year"></span>
+                BioMed Hub.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button
+    id="backToTop"
+    type="button"
+    aria-label="Back to top">
+
+    ↑
+
+</button>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+
+        /* ================================================
+           MOBILE MENU
+        ================================================ */
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navbar =
+            document.getElementById("navbar");
+
+
+        if (menuToggle && navbar) {
+
+            menuToggle.addEventListener(
+                "click",
+                function () {
+
+                    navbar.classList.toggle(
+                        "active"
+                    );
+
+                    const open =
+                        navbar.classList.contains(
+                            "active"
+                        );
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        open
+                    );
+
+                }
+            );
+
+
+            navbar
+                .querySelectorAll("a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            navbar.classList.remove(
+                                "active"
+                            );
+
+                            menuToggle.setAttribute(
+                                "aria-expanded",
+                                "false"
+                            );
+
+                        }
+                    );
+
+                });
+
+        }
+
+
+        /* ================================================
+           HEADER SHADOW
+        ================================================ */
+
+        const header =
+            document.getElementById("header");
+
+
+        window.addEventListener(
+            "scroll",
+            function () {
+
+                if (!header) {
+                    return;
+                }
+
+                if (window.scrollY > 30) {
+
+                    header.classList.add(
+                        "scrolled"
+                    );
+
+                } else {
+
+                    header.classList.remove(
+                        "scrolled"
+                    );
+
+                }
+
+            }
+        );
+
+
+        /* ================================================
+           CURRENT YEAR
+        ================================================ */
+
+        const year =
+            document.getElementById("year");
+
+
+        if (year) {
+
+            year.textContent =
+                new Date().getFullYear();
+
+        }
+
+
+        /* ================================================
+           BACK TO TOP
+        ================================================ */
+
+        const backToTop =
+            document.getElementById(
+                "backToTop"
+            );
+
+
+        if (backToTop) {
+
+            window.addEventListener(
+                "scroll",
+                function () {
+
+                    if (window.scrollY > 350) {
+
+                        backToTop.classList.add(
+                            "visible"
+                        );
+
+                    } else {
+
+                        backToTop.classList.remove(
+                            "visible"
+                        );
+
+                    }
+
+                }
+            );
+
+
+            backToTop.addEventListener(
+                "click",
+                function () {
+
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+
+                }
+            );
+
+        }
+
+    });
+
+</script>
+
+
+</body>
+
+</html>
+```

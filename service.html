@@ -1,0 +1,1677 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Services | BioMed Hub
+    </title>
+
+    <meta name="description"
+          content="BioMed Hub offers biomedical internships, online knowledge transfer, biomedical career guidance, placement mentoring and freelance opportunities.">
+
+    <meta name="keywords"
+          content="Biomedical Internship, Biomedical Engineering Training, Online Biomedical Training, Biomedical Career Guidance, Placement Mentoring, Freelance Biomedical Opportunities, BioMed Hub">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+          rel="stylesheet">
+
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Lato", Arial, sans-serif;
+            background: #ffffff;
+            color: #111111;
+            font-size: 18px;
+            line-height: 1.55;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+
+        /* =====================================================
+           CONTAINER
+        ===================================================== */
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: 0.3s ease;
+        }
+
+        .header.scrolled {
+            box-shadow:
+                0 2px 12px rgba(0, 0, 0, 0.10);
+        }
+
+        .header-container {
+            min-height: 105px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+
+        /* =====================================================
+           LOGO
+        ===================================================== */
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .logo-symbol {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #12a8c0;
+            color: #ffffff;
+            font-size: 42px;
+            font-weight: 900;
+            line-height: 1;
+        }
+
+        .logo-text {
+            font-size: 29px;
+            line-height: 1;
+            color: #222222;
+            font-weight: 400;
+        }
+
+        .logo-text strong {
+            font-weight: 900;
+            color: #12a8c0;
+        }
+
+        .logo-subtitle {
+            display: block;
+            margin-top: 5px;
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #777777;
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 31px;
+        }
+
+        .nav-link {
+            font-size: 17px;
+            color: #111111;
+            padding: 40px 0;
+            position: relative;
+            transition: color 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #12a8c0;
+        }
+
+        .nav-link.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 27px;
+            height: 2px;
+            background: #12a8c0;
+        }
+
+        .nav-register {
+            background: #438de3;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 3px;
+            font-size: 16px;
+            font-weight: 700;
+            transition: 0.2s ease;
+        }
+
+        .nav-register:hover {
+            background: #2675cc;
+        }
+
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: transparent;
+            font-size: 30px;
+            cursor: pointer;
+            color: #111111;
+        }
+
+
+        /* =====================================================
+           PAGE BANNER
+        ===================================================== */
+
+        .page-banner {
+            width: 100%;
+            height: 300px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(0, 35, 50, 0.72),
+                    rgba(0, 35, 50, 0.72)
+                ),
+
+                url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=80")
+                center / cover no-repeat;
+        }
+
+        .page-banner-content {
+            text-align: center;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .page-banner-content h1 {
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .page-banner-content p {
+            font-size: 20px;
+            font-weight: 400;
+        }
+
+
+        /* =====================================================
+           BREADCRUMB
+        ===================================================== */
+
+        .breadcrumb-wrapper {
+            padding-top: 24px;
+        }
+
+        .breadcrumb {
+            padding-bottom: 15px;
+            border-bottom: 1px solid #cfcfcf;
+            font-size: 18px;
+            color: #111111;
+        }
+
+        .breadcrumb a:hover {
+            color: #12a8c0;
+        }
+
+
+        /* =====================================================
+           SERVICES SECTION
+        ===================================================== */
+
+        .services-section {
+            padding: 50px 0 70px;
+        }
+
+        .section-intro {
+            max-width: 850px;
+            margin-bottom: 45px;
+        }
+
+        .section-intro h2 {
+            color: #12a6b8;
+            font-size: 34px;
+            line-height: 1.25;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .section-intro p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333333;
+        }
+
+
+        /* =====================================================
+           SERVICE CARD
+        ===================================================== */
+
+        .service-card {
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            padding: 30px 32px;
+            margin-bottom: 28px;
+            background: #ffffff;
+
+            transition:
+                transform 0.2s ease,
+                box-shadow 0.2s ease,
+                border-color 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 8px 25px
+                rgba(0, 0, 0, 0.08);
+
+            border-color: #12a8c0;
+        }
+
+
+        /* =====================================================
+           SERVICE NUMBER
+        ===================================================== */
+
+        .service-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 48px;
+            height: 48px;
+
+            margin-bottom: 15px;
+
+            border-radius: 50%;
+
+            background: #12a8c0;
+            color: #ffffff;
+
+            font-size: 21px;
+            font-weight: 900;
+        }
+
+
+        /* =====================================================
+           SERVICE TITLE
+        ===================================================== */
+
+        .service-card h3 {
+            color: #12a6b8;
+            font-size: 29px;
+            line-height: 1.3;
+            font-weight: 900;
+            margin-bottom: 14px;
+        }
+
+        .service-card p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 17px;
+            color: #222222;
+        }
+
+        .service-card strong {
+            font-weight: 900;
+        }
+
+
+        /* =====================================================
+           SERVICE LIST
+        ===================================================== */
+
+        .service-card ul {
+            margin-top: 8px;
+            margin-bottom: 8px;
+        }
+
+        .service-card li {
+            font-size: 18px;
+            line-height: 1.55;
+            margin-bottom: 10px;
+            padding-left: 4px;
+        }
+
+
+        /* =====================================================
+           IMPORTANT NOTE
+        ===================================================== */
+
+        .service-note {
+            margin-top: 20px;
+            padding: 15px 18px;
+
+            background: #f3f8fa;
+
+            border-left: 4px solid #438de3;
+
+            font-size: 17px;
+            line-height: 1.55;
+        }
+
+        .service-note strong {
+            color: #438de3;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .training-cta {
+            margin-top: 20px;
+            padding: 45px 20px;
+
+            background: #f3f8fa;
+
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+
+            text-align: center;
+        }
+
+        .training-cta h2 {
+            color: #12a6b8;
+            font-size: 34px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .training-cta p {
+            max-width: 760px;
+            margin: 0 auto 22px;
+            font-size: 18px;
+        }
+
+        .cta-button {
+            display: inline-block;
+
+            background: #438de3;
+            color: #ffffff;
+
+            padding: 13px 28px;
+
+            border-radius: 28px;
+
+            font-size: 18px;
+            font-weight: 900;
+
+            transition: 0.2s ease;
+        }
+
+        .cta-button:hover {
+            background: #2675cc;
+            transform: translateY(-1px);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .footer {
+            background: #ffffff;
+            border-top: 1px solid #dddddd;
+            padding-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns:
+                1.5fr
+                1fr
+                1fr
+                1fr;
+
+            gap: 40px;
+
+            padding-bottom: 35px;
+        }
+
+        .footer h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+
+            color: #12a6b8;
+
+            font-weight: 900;
+        }
+
+        .footer p {
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .footer a {
+            display: block;
+
+            font-size: 16px;
+
+            margin-bottom: 8px;
+        }
+
+        .footer a:hover {
+            color: #12a6b8;
+        }
+
+        .footer-brand p {
+            max-width: 330px;
+
+            margin-top: 15px;
+
+            color: #555555;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #eeeeee;
+
+            padding: 17px 0;
+
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+
+            font-size: 14px;
+
+            color: #666666;
+        }
+
+
+        /* =====================================================
+           BACK TO TOP
+        ===================================================== */
+
+        #backToTop {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 45px;
+            height: 45px;
+
+            border: none;
+            border-radius: 50%;
+
+            background: #438de3;
+            color: #ffffff;
+
+            font-size: 22px;
+
+            cursor: pointer;
+
+            opacity: 0;
+            visibility: hidden;
+
+            transform: translateY(10px);
+
+            transition: 0.3s ease;
+
+            z-index: 999;
+        }
+
+        #backToTop.visible {
+            opacity: 1;
+            visibility: visible;
+
+            transform: translateY(0);
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - TABLET
+        ===================================================== */
+
+        @media (max-width: 1000px) {
+
+            .header-container {
+                min-height: 85px;
+            }
+
+            .navbar {
+                gap: 18px;
+            }
+
+            .nav-link {
+                font-size: 15px;
+            }
+
+            .footer-grid {
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - MOBILE
+        ===================================================== */
+
+        @media (max-width: 760px) {
+
+            body {
+                font-size: 16px;
+            }
+
+            .header-container {
+                min-height: 75px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .navbar {
+                position: absolute;
+
+                top: 75px;
+                left: 0;
+                right: 0;
+
+                background: #ffffff;
+
+                border-top: 1px solid #eeeeee;
+
+                box-shadow:
+                    0 5px 15px
+                    rgba(0, 0, 0, 0.10);
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 0;
+
+                padding: 10px 20px 20px;
+            }
+
+            .navbar.active {
+                display: flex;
+            }
+
+            .nav-link {
+                padding: 13px 0;
+
+                border-bottom: 1px solid #eeeeee;
+            }
+
+            .nav-link.active::after {
+                display: none;
+            }
+
+            .nav-register {
+                text-align: center;
+
+                margin-top: 12px;
+            }
+
+            .logo-symbol {
+                width: 43px;
+                height: 43px;
+
+                font-size: 32px;
+            }
+
+            .logo-text {
+                font-size: 23px;
+            }
+
+            .page-banner {
+                height: 230px;
+            }
+
+            .page-banner-content h1 {
+                font-size: 31px;
+            }
+
+            .page-banner-content p {
+                font-size: 16px;
+            }
+
+            .breadcrumb-wrapper {
+                padding-top: 18px;
+            }
+
+            .breadcrumb {
+                font-size: 15px;
+            }
+
+            .services-section {
+                padding: 32px 0 50px;
+            }
+
+            .section-intro h2 {
+                font-size: 28px;
+            }
+
+            .section-intro p {
+                font-size: 17px;
+            }
+
+            .service-card {
+                padding: 25px 22px;
+            }
+
+            .service-card h3 {
+                font-size: 26px;
+            }
+
+            .service-card p,
+            .service-card li {
+                font-size: 17px;
+            }
+
+            .training-cta h2 {
+                font-size: 28px;
+            }
+
+            .training-cta p {
+                font-size: 17px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+
+                gap: 25px;
+            }
+
+        }
+
+
+        /* =====================================================
+           SMALL MOBILE
+        ===================================================== */
+
+        @media (max-width: 430px) {
+
+            .container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .logo-text {
+                font-size: 20px;
+            }
+
+            .logo-symbol {
+                width: 39px;
+                height: 39px;
+
+                font-size: 29px;
+            }
+
+            .page-banner {
+                height: 200px;
+            }
+
+            .page-banner-content h1 {
+                font-size: 27px;
+            }
+
+            .section-intro h2 {
+                font-size: 25px;
+            }
+
+            .service-card h3 {
+                font-size: 24px;
+            }
+
+            .service-card {
+                padding: 22px 18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header"
+        id="header">
+
+    <div class="container header-container">
+
+
+        <!-- LOGO -->
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo-symbol">
+                +
+            </span>
+
+            <span>
+
+                <span class="logo-text">
+                    BioMed <strong>Hub</strong>
+                </span>
+
+                <span class="logo-subtitle">
+                    BIOMEDICAL ENGINEERING TRAINING
+                </span>
+
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navbar"
+             id="navbar">
+
+
+            <!-- HOME -->
+
+            <a href="index.html"
+               class="nav-link">
+
+                Home
+
+            </a>
+
+
+            <!-- SERVICES -->
+
+            <a href="service.html"
+               class="nav-link active">
+
+                Services
+
+            </a>
+
+
+            <!-- TRAINING -->
+
+            <a href="equipment.html"
+               class="nav-link">
+
+                Training
+
+            </a>
+
+
+            <!-- CAREERS -->
+
+            <a href="index.html#careers"
+               class="nav-link">
+
+                Careers
+
+            </a>
+
+
+            <!-- ABOUT -->
+
+            <a href="index.html#about"
+               class="nav-link">
+
+                About Us
+
+            </a>
+
+
+            <!-- CONTACT -->
+
+            <a href="index.html#contact"
+               class="nav-link">
+
+                Contact Us
+
+            </a>
+
+
+            <!-- ENQUIRE -->
+
+            <a href="index.html#register"
+               class="nav-register">
+
+                Enquire Now
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open Menu"
+                aria-expanded="false">
+
+            ☰
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     PAGE BANNER
+===================================================== -->
+
+<section class="page-banner">
+
+    <div class="page-banner-content">
+
+        <h1>
+            Our Services
+        </h1>
+
+        <p>
+            Practical Learning • Career Guidance • Professional Development
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     BREADCRUMB
+===================================================== -->
+
+<div class="container breadcrumb-wrapper">
+
+    <div class="breadcrumb">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        //
+
+        Services
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section class="services-section">
+
+    <div class="container">
+
+
+        <!-- INTRODUCTION -->
+
+        <div class="section-intro">
+
+            <h2>
+                Detailed Service Descriptions
+            </h2>
+
+            <p>
+
+                BioMed Hub provides practical learning,
+                technical guidance and career-development
+                services for biomedical engineering students,
+                graduates and professionals.
+
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             SERVICE 1
+        ================================================== -->
+
+        <article class="service-card"
+                 id="biomedical-internship">
+
+            <span class="service-number">
+                01
+            </span>
+
+            <h3>
+                Biomedical Internship
+            </h3>
+
+            <p>
+
+                Our internship program provides immersive,
+                hands-on training with biomedical equipment
+                in hospitals, diagnostic centers and
+                research labs.
+
+                Participants gain practical exposure to:
+
+            </p>
+
+            <ul>
+
+                <li>
+                    Device installation, calibration and
+                    preventive maintenance
+                </li>
+
+                <li>
+                    Troubleshooting techniques for ICU
+                    and OT equipment
+                </li>
+
+                <li>
+                    Real-time workflow integration with
+                    healthcare professionals
+                </li>
+
+            </ul>
+
+            <p>
+
+                This experience helps students transition
+                smoothly from classroom learning to industry
+                practice, making them more confident and
+                job-ready.
+
+            </p>
+
+        </article>
+
+
+        <!-- =================================================
+             SERVICE 2
+        ================================================== -->
+
+        <article class="service-card"
+                 id="online-knowledge-transfer">
+
+            <span class="service-number">
+                02
+            </span>
+
+            <h3>
+                Online Knowledge Transfer
+            </h3>
+
+            <p>
+
+                We deliver structured online learning
+                modules that combine theoretical knowledge
+                with practical demonstrations.
+
+                Key features include:
+
+            </p>
+
+            <ul>
+
+                <li>
+                    Interactive tutorials on biomedical
+                    devices such as syringe pumps,
+                    infusion pumps, multimeters and
+                    other commonly used equipment
+                </li>
+
+                <li>
+                    Case studies and real-world scenarios
+                    for technical problem-solving
+                </li>
+
+                <li>
+                    Flexible access to recorded sessions
+                    and live Q&amp;A
+                </li>
+
+            </ul>
+
+            <p>
+
+                This service empowers learners to build
+                technical confidence and improve their
+                understanding of biomedical equipment
+                from anywhere in the world.
+
+            </p>
+
+        </article>
+
+
+        <!-- =================================================
+             SERVICE 3
+        ================================================== -->
+
+        <article class="service-card"
+                 id="biomedical-scope">
+
+            <span class="service-number">
+                03
+            </span>
+
+            <h3>
+                Biomedical Scope Ideas
+            </h3>
+
+            <p>
+
+                Discover the wide-ranging opportunities
+                available in biomedical engineering.
+
+                Our guidance covers:
+
+            </p>
+
+            <ul>
+
+                <li>
+                    Career pathways in hospitals, research
+                    organizations and medical device companies
+                </li>
+
+                <li>
+                    Insights into emerging technologies such
+                    as AI in healthcare, wearable sensors
+                    and nanomedicine
+                </li>
+
+                <li>
+                    Roadmaps for higher studies, professional
+                    certifications and global opportunities
+                </li>
+
+            </ul>
+
+            <p>
+
+                This service helps learners understand
+                the future of biomedical engineering,
+                envision their career path and align
+                their skills with industry demand.
+
+            </p>
+
+        </article>
+
+
+        <!-- =================================================
+             SERVICE 4
+        ================================================== -->
+
+        <article class="service-card"
+                 id="placement-mentoring">
+
+            <span class="service-number">
+                04
+            </span>
+
+            <h3>
+                Placement Mentoring
+            </h3>
+
+            <p>
+
+                We provide mentoring sessions designed
+                to help students prepare for biomedical
+                engineering placement opportunities.
+
+                Our focus areas include:
+
+            </p>
+
+            <ul>
+
+                <li>
+                    Resume and portfolio building tailored
+                    to biomedical engineering roles
+                </li>
+
+                <li>
+                    Mock interviews and technical
+                    question-and-answer practice
+                </li>
+
+                <li>
+                    Industry insights and expectations
+                    from recruiters
+                </li>
+
+            </ul>
+
+
+            <div class="service-note">
+
+                <strong>Important Note:</strong>
+
+                We provide mentoring, guidance and ideas,
+                not direct placement support. Our objective
+                is to help students develop independence,
+                technical confidence and professional
+                readiness.
+
+            </div>
+
+        </article>
+
+
+        <!-- =================================================
+             SERVICE 5
+        ================================================== -->
+
+        <article class="service-card"
+                 id="freelance-opportunities">
+
+            <span class="service-number">
+                05
+            </span>
+
+            <h3>
+                Freelance Opportunities
+            </h3>
+
+            <p>
+
+                For professionals seeking flexible career
+                options, we provide guidance on exploring
+                freelance biomedical engineering work.
+
+                This includes:
+
+            </p>
+
+            <ul>
+
+                <li>
+                    Consulting opportunities with hospitals
+                    and healthcare startups
+                </li>
+
+                <li>
+                    Independent technical services for
+                    device calibration and maintenance
+                </li>
+
+                <li>
+                    Project-based collaborations in research,
+                    development and innovation
+                </li>
+
+            </ul>
+
+            <p>
+
+                Freelancing can allow biomedical engineers
+                to diversify their professional experience
+                while contributing to healthcare innovation
+                through project-based opportunities.
+
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="training-cta">
+
+    <div class="container">
+
+        <h2>
+            Ready to Build Your Biomedical Career?
+        </h2>
+
+        <p>
+
+            Explore our training and professional
+            development services and take the next
+            step toward building practical biomedical
+            engineering skills.
+
+        </p>
+
+
+        <a
+            href="https://wa.me/919751813346?text=Hello%20BioMed%20Hub%2C%20I%20am%20interested%20in%20your%20biomedical%20services."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-button">
+
+            WhatsApp Us
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+            <a href="index.html"
+               class="logo">
+
+                <span class="logo-symbol">
+                    +
+                </span>
+
+                <span>
+
+                    <span class="logo-text">
+                        BioMed <strong>Hub</strong>
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <p>
+
+                Practical biomedical engineering training
+                for students, graduates and healthcare
+                technology professionals.
+
+            </p>
+
+        </div>
+
+
+        <!-- SERVICES -->
+
+        <div>
+
+            <h3>
+                Services
+            </h3>
+
+            <a href="service.html#biomedical-internship">
+                Biomedical Internship
+            </a>
+
+            <a href="service.html#online-knowledge-transfer">
+                Online Knowledge Transfer
+            </a>
+
+            <a href="service.html#biomedical-scope">
+                Biomedical Scope Ideas
+            </a>
+
+            <a href="service.html#placement-mentoring">
+                Placement Mentoring
+            </a>
+
+            <a href="service.html#freelance-opportunities">
+                Freelance Opportunities
+            </a>
+
+        </div>
+
+
+        <!-- TRAINING -->
+
+        <div>
+
+            <h3>
+                Training
+            </h3>
+
+            <a href="equipment.html">
+                Medical Equipment
+            </a>
+
+            <a href="index.html#curriculum">
+                Curriculum
+            </a>
+
+            <a href="index.html#program">
+                Training Program
+            </a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div>
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                India
+            </p>
+
+            <p>
+                WhatsApp Only
+            </p>
+
+            <a
+                href="https://wa.me/919751813346"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                +91 97518 13346
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <div class="container">
+
+            <p>
+
+                © <span id="year"></span>
+                BioMed Hub.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button id="backToTop"
+        type="button"
+        aria-label="Back to top">
+
+    ↑
+
+</button>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+
+        /* ================================================
+           MOBILE MENU
+        ================================================ */
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navbar =
+            document.getElementById("navbar");
+
+
+        if (menuToggle && navbar) {
+
+            menuToggle.addEventListener(
+                "click",
+                function () {
+
+                    navbar.classList.toggle(
+                        "active"
+                    );
+
+                    const open =
+                        navbar.classList.contains(
+                            "active"
+                        );
+
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        open
+                    );
+
+                }
+            );
+
+
+            navbar
+                .querySelectorAll("a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            navbar.classList.remove(
+                                "active"
+                            );
+
+                            menuToggle.setAttribute(
+                                "aria-expanded",
+                                "false"
+                            );
+
+                        }
+                    );
+
+                });
+
+        }
+
+
+        /* ================================================
+           HEADER SHADOW
+        ================================================ */
+
+        const header =
+            document.getElementById("header");
+
+
+        window.addEventListener(
+            "scroll",
+            function () {
+
+                if (!header) {
+                    return;
+                }
+
+                if (window.scrollY > 30) {
+
+                    header.classList.add(
+                        "scrolled"
+                    );
+
+                } else {
+
+                    header.classList.remove(
+                        "scrolled"
+                    );
+
+                }
+
+            }
+        );
+
+
+        /* ================================================
+           CURRENT YEAR
+        ================================================ */
+
+        const year =
+            document.getElementById("year");
+
+
+        if (year) {
+
+            year.textContent =
+                new Date().getFullYear();
+
+        }
+
+
+        /* ================================================
+           BACK TO TOP
+        ================================================ */
+
+        const backToTop =
+            document.getElementById(
+                "backToTop"
+            );
+
+
+        if (backToTop) {
+
+            window.addEventListener(
+                "scroll",
+                function () {
+
+                    if (window.scrollY > 350) {
+
+                        backToTop.classList.add(
+                            "visible"
+                        );
+
+                    } else {
+
+                        backToTop.classList.remove(
+                            "visible"
+                        );
+
+                    }
+
+                }
+            );
+
+
+            backToTop.addEventListener(
+                "click",
+                function () {
+
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+
+                }
+            );
+
+        }
+
+    });
+
+</script>
+
+
+</body>
+
+</html>
+```
